@@ -106,3 +106,34 @@ describe.each(["2d", "webgl2"] as const)("%s frame extraction", (canvasRendering
     processor.dispose();
   });
 });
+
+describe("webgl2 detached buffer", () => {
+  it("allocates a fresh buffer when the previous one was transferred away", () => {
+    const processor = new VideoFrameProcessor({ canvasRenderingMode: "webgl2", fallbackWebGlTo2d: false });
+    const source = sourceCanvas();
+    const expected = source.getContext("2d")!.getImageData(0, 0, source.width, source.height);
+    const warn = vi.spyOn(console, "warn").mockImplementation(() => undefined);
+
+    try {
+      const first = processor.getImageData(source);
+      expect(warn).not.toHaveBeenCalled();
+
+      // Simulate handing the frame to a worker that never returns it
+      const channel = new MessageChannel();
+      channel.port1.postMessage(first.data.buffer, [first.data.buffer]);
+      channel.port1.close();
+      channel.port2.close();
+      expect(processor.isBufferDetached()).toBe(true);
+
+      const second = processor.getImageData(source);
+
+      expect(processor.isBufferDetached()).toBe(false);
+      expect(warn).toHaveBeenCalledExactlyOnceWith("Frame buffer is detached, allocating a new one");
+      expect([second.width, second.height]).toEqual([source.width, source.height]);
+      expect(second.data).toEqual(expected.data);
+    } finally {
+      warn.mockRestore();
+      processor.dispose();
+    }
+  });
+});

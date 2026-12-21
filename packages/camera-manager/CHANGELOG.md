@@ -1,5 +1,16 @@
 # @microblink/camera-manager
 
+## 8.3.0
+
+### Minor Changes
+
+- Improved camera auto-selection to prefer real cameras over virtual ones, configurable with `setDemotedCameraNamePatterns`.
+
+### Patch Changes
+
+- Removed `solid-zustand` from the optional peer dependencies of `@microblink/camera-manager`. The `@microblink/camera-manager/ui` entrypoint now bundles it, so applications that use the UI no longer install `solid-zustand` and keep their own `zustand` version. `zustand` stays a regular dependency.
+- Fixed frame capture getting stuck after a failed frame: the WebGL2 frame processor now logs a warning and allocates a new buffer when the previous one was not returned, instead of throwing "Buffer is detached!" on every following frame, so retrying the scan recovers.
+
 ## 8.2.1
 
 ### Patch Changes

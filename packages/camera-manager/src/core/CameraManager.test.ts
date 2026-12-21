@@ -69,6 +69,45 @@ describe("CameraManager - Camera Devices", () => {
     expect((await secondManager.getCameraDevices()).map((camera) => camera.name)).toEqual(allNames);
   });
 
+  describe.each([
+    { setting: "not set", demoted: undefined, selected: "FaceTime HD Camera" },
+    { setting: "true", demoted: true, selected: "FaceTime HD Camera" },
+    { setting: "false", demoted: false, selected: "OBS Virtual Camera" },
+    { setting: "a custom list", demoted: ["facetime"], selected: "OBS Virtual Camera" },
+  ])("auto-selection when demoted cameras are $setting", ({ demoted, selected }) => {
+    test(`selects ${selected} and keeps all cameras in the list`, async () => {
+      vi.spyOn(navigator.mediaDevices, "enumerateDevices").mockResolvedValue([
+        createMockInputDeviceInfo({ label: "FaceTime HD Camera" }),
+        createMockInputDeviceInfo({ label: "OBS Virtual Camera" }),
+      ]);
+      const stream = new MediaStream();
+      const track = {
+        getCapabilities: () => ({ width: { min: 320, max: 1920 }, height: { min: 240, max: 1080 } }),
+        getSettings: () => ({ width: 1920, height: 1080 }),
+      } as unknown as MediaStreamTrack;
+      vi.spyOn(stream, "getVideoTracks").mockReturnValue([track]);
+      vi.spyOn(navigator.mediaDevices, "getUserMedia").mockResolvedValue(stream);
+      const manager = new CameraManager();
+      const videoElement = document.createElement("video");
+      document.body.append(videoElement);
+      store.setState({ videoElement });
+
+      if (demoted !== undefined) {
+        manager.setDemotedCameraNamePatterns(demoted);
+      }
+
+      await manager.startCameraStream({ autoplay: false, preferredFacing: "front" });
+
+      expect(manager.selectedCamera?.name).toBe(selected);
+      expect((await manager.getCameraDevices()).map((camera) => camera.name)).toEqual([
+        "FaceTime HD Camera",
+        "OBS Virtual Camera",
+      ]);
+
+      videoElement.remove();
+    });
+  });
+
   test("uses the browser again after a reset", async () => {
     const hooks = createHooks();
     const browserGetUserMedia = vi.spyOn(navigator.mediaDevices, "getUserMedia").mockResolvedValue(new MediaStream());

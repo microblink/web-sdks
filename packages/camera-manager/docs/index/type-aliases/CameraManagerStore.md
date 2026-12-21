@@ -28,6 +28,15 @@ All detected cameras, before name and facing filters.
 
 ***
 
+### demotedCameraNamePatterns
+
+> **demotedCameraNamePatterns**: readonly `string`[]
+
+Case-insensitive name fragments of cameras that are never selected automatically when another camera is available.
+Users can still select these cameras manually.
+
+***
+
 ### errorState?
 
 > `optional` **errorState?**: `Error` \| [`CameraError`](../classes/CameraError.md)

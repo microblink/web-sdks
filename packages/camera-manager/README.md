@@ -10,9 +10,9 @@ Production consumer bundle sizes for `@microblink/camera-manager`:
 
 | Entrypoint | Minified | Gzip     |
 | ---------- | -------- | -------- |
-| `root`     | 97.82 kB | 28.58 kB |
-| `/core`    | 43.50 kB | 13.37 kB |
-| `/ui`      | 63.46 kB | 18.25 kB |
+| `root`     | 84.61 kB | 26.63 kB |
+| `/core`    | 37.35 kB | 12.53 kB |
+| `/ui`      | 54.70 kB | 16.88 kB |
 
 External packages and runtime assets such as workers, WASM, and models are excluded. Shared code is included in each entrypoint that loads it.
 
@@ -21,7 +21,7 @@ _Generated automatically. Do not edit manually._
 
 ## Overview
 
-See the [custom UI example](../../apps/examples/camera-manager-custom-ui/) for a custom interface built with the `/core` entrypoint.
+See the [custom UI example](../../apps/examples/camera-manager/camera-manager-custom-ui/) for a custom interface built with the `/core` entrypoint.
 
 - Handles camera selection, permissions, and video stream lifecycle.
 - Provides access to video frames for downstream processing.
@@ -96,7 +96,7 @@ const removeCallback = cameraManager.addFrameCaptureCallback((imageData) => {
 cameraManager.stopStream();
 ```
 
-See the [`camera-manager` example](../../apps/examples/camera-manager/src/App.tsx) for more usage details.
+See the [`camera-manager` example](../../apps/examples/camera-manager/camera-manager/src/App.tsx) for more usage details.
 
 ## API
 
@@ -111,6 +111,7 @@ See the [`camera-manager` example](../../apps/examples/camera-manager/src/App.ts
 - `setResolution(resolution)`: Sets the desired video resolution (e.g., `"1080p"`).
 - `setFacingFilter(facingModes)`: Filters available cameras by facing mode (`"front"` or `"back"`).
 - `setExcludedCameraNamePatterns(patterns)`: Sets parts of camera names to exclude from available camera lists.
+- `setDemotedCameraNamePatterns(patterns)`: Sets parts of camera names that are not selected automatically. Accepts `true` (default patterns, also used when called without a value), `false` (none), or a list. Users can still select these cameras.
 - `getCameraDevices()`: Returns available camera devices.
 - `selectCamera(camera)`: Selects a specific camera device.
 - `setCameraMirrorX(mirrorX)`: Mirrors the video horizontally if needed.
@@ -129,13 +130,28 @@ cameraManager.setExcludedCameraNamePatterns([...defaultExcludedCameraPatterns, "
 
 To include all cameras, call `cameraManager.setExcludedCameraNamePatterns([])`.
 
+### Demoted cameras
+
+A demoted camera stays in the camera list, and users can select it. The camera manager does not select it automatically, unless no other camera is available. By default, cameras with "virtual" in their name are demoted. To demote more cameras while keeping the defaults:
+
+```js
+import { CameraManager, defaultDemotedCameraPatterns } from "@microblink/camera-manager/core";
+
+const cameraManager = new CameraManager();
+cameraManager.setDemotedCameraNamePatterns([...defaultDemotedCameraPatterns, "other camera name"]);
+```
+
+To turn it off, call `cameraManager.setDemotedCameraNamePatterns(false)`.
+
+Patterns use the same matching rules as excluded patterns. A camera that matches an excluded pattern is removed from the list, even when it also matches a demoted pattern.
+
 ### UI Integration
 
 The root and `/ui` entries require the UI peer dependencies. Install them explicitly; they are optional package peers
 only so `/core` consumers do not install a Solid runtime:
 
 ```sh
-npm install solid-js @ark-ui/solid solid-zustand @solid-primitives/keyed
+npm install solid-js @ark-ui/solid @solid-primitives/keyed
 ```
 
 To use the built-in UI, use:

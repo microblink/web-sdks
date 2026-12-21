@@ -302,25 +302,15 @@ Session.vim
 # JetBrains IDEs
 .idea
 
-# Clion bazel plugin files
-.clwb
-
-#mise local
-mise.local.toml
 
 # npmrc
 .npmrc
 
-# Bazel files
-/bazel-*
-/external
-
-automatic.bazelrc
-.bazeltargets
 
 # Temporary files
 tmp/
 
-# GitHub Actions Google authentication credentials
-gha-creds-*.json
+# Local planning docs, not committed
+docs/superpowers/
+
 localization.lock.json

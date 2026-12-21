@@ -1,0 +1,2504 @@
+{
+  "video": [
+    {
+      "settings": {
+        "inputImageSource": "video",
+        "scanningMode": "automatic",
+        "scanningSettings": {
+          "documentCaptureModule": {
+            "cropType": "not-cropped",
+            "unsupportedDocumentsAllowed": false,
+            "secondSideWithNoExtractableDataSkipped": true,
+            "passportDataPageScanOnly": true,
+            "faceImageExtractionEnabled": false,
+            "faceImagePresenceMandatory": false,
+            "signatureImageExtractionEnabled": false,
+            "signatureImagePresenceMandatory": false,
+            "inputImageReturnEnabled": false,
+            "documentImageReturnEnabled": false,
+            "dotsPerInch": 250,
+            "extensionFactor": 0,
+            "blurSensitivityLevel": "mid",
+            "glareSensitivityLevel": "mid",
+            "tiltSensitivityLevel": "mid",
+            "imageWithPoorLightingRejected": true,
+            "inputImageSelectionStrategy": "balanced"
+          },
+          "barcodeModule": {
+            "presenceMandatory": false,
+            "barcodeImageReturnEnabled": false,
+            "pdf417ScanningEnabled": true,
+            "qrScanningEnabled": true,
+            "upceScanningEnabled": false,
+            "upcaScanningEnabled": false,
+            "code128ScanningEnabled": false,
+            "code39ScanningEnabled": false,
+            "ean8ScanningEnabled": false,
+            "ean13ScanningEnabled": false,
+            "itfScanningEnabled": false,
+            "dataMatrixScanningEnabled": false,
+            "aztecScanningEnabled": false
+          },
+          "mrzModule": {
+            "presenceMandatory": false
+          },
+          "vizModule": {
+            "presenceMandatory": false,
+            "characterValidationEnabled": true
+          },
+          "maxAllowedMismatchesPerField": 0
+        }
+      }
+    },
+    {
+      "useCase": {},
+      "settings": {
+        "inputImageSource": "video",
+        "scanningMode": "automatic",
+        "scanningSettings": {
+          "documentCaptureModule": {
+            "cropType": "not-cropped",
+            "unsupportedDocumentsAllowed": false,
+            "secondSideWithNoExtractableDataSkipped": true,
+            "passportDataPageScanOnly": true,
+            "faceImageExtractionEnabled": false,
+            "faceImagePresenceMandatory": false,
+            "signatureImageExtractionEnabled": false,
+            "signatureImagePresenceMandatory": false,
+            "inputImageReturnEnabled": false,
+            "documentImageReturnEnabled": false,
+            "dotsPerInch": 250,
+            "extensionFactor": 0,
+            "blurSensitivityLevel": "mid",
+            "glareSensitivityLevel": "mid",
+            "tiltSensitivityLevel": "mid",
+            "imageWithPoorLightingRejected": true,
+            "inputImageSelectionStrategy": "balanced"
+          },
+          "barcodeModule": {
+            "presenceMandatory": false,
+            "barcodeImageReturnEnabled": false,
+            "pdf417ScanningEnabled": true,
+            "qrScanningEnabled": true,
+            "upceScanningEnabled": false,
+            "upcaScanningEnabled": false,
+            "code128ScanningEnabled": false,
+            "code39ScanningEnabled": false,
+            "ean8ScanningEnabled": false,
+            "ean13ScanningEnabled": false,
+            "itfScanningEnabled": false,
+            "dataMatrixScanningEnabled": false,
+            "aztecScanningEnabled": false
+          },
+          "mrzModule": {
+            "presenceMandatory": false
+          },
+          "vizModule": {
+            "presenceMandatory": false,
+            "characterValidationEnabled": true
+          },
+          "maxAllowedMismatchesPerField": 0
+        }
+      }
+    },
+    {
+      "useCase": {
+        "scenario": "general",
+        "quality": "balanced",
+        "captureEnvironment": "hand-held"
+      },
+      "settings": {
+        "inputImageSource": "video",
+        "scanningMode": "automatic",
+        "scanningSettings": {
+          "documentCaptureModule": {
+            "cropType": "not-cropped",
+            "unsupportedDocumentsAllowed": false,
+            "secondSideWithNoExtractableDataSkipped": true,
+            "passportDataPageScanOnly": true,
+            "faceImageExtractionEnabled": false,
+            "faceImagePresenceMandatory": false,
+            "signatureImageExtractionEnabled": false,
+            "signatureImagePresenceMandatory": false,
+            "inputImageReturnEnabled": false,
+            "documentImageReturnEnabled": false,
+            "dotsPerInch": 250,
+            "extensionFactor": 0,
+            "blurSensitivityLevel": "mid",
+            "glareSensitivityLevel": "mid",
+            "tiltSensitivityLevel": "mid",
+            "imageWithPoorLightingRejected": true,
+            "inputImageSelectionStrategy": "balanced"
+          },
+          "barcodeModule": {
+            "presenceMandatory": false,
+            "barcodeImageReturnEnabled": false,
+            "pdf417ScanningEnabled": true,
+            "qrScanningEnabled": true,
+            "upceScanningEnabled": false,
+            "upcaScanningEnabled": false,
+            "code128ScanningEnabled": false,
+            "code39ScanningEnabled": false,
+            "ean8ScanningEnabled": false,
+            "ean13ScanningEnabled": false,
+            "itfScanningEnabled": false,
+            "dataMatrixScanningEnabled": false,
+            "aztecScanningEnabled": false
+          },
+          "mrzModule": {
+            "presenceMandatory": false
+          },
+          "vizModule": {
+            "presenceMandatory": false,
+            "characterValidationEnabled": true
+          },
+          "maxAllowedMismatchesPerField": 0
+        }
+      }
+    },
+    {
+      "useCase": {
+        "scenario": "general",
+        "quality": "balanced",
+        "captureEnvironment": "stationary"
+      },
+      "settings": {
+        "inputImageSource": "video",
+        "scanningMode": "automatic",
+        "scanningSettings": {
+          "documentCaptureModule": {
+            "cropType": "not-cropped",
+            "unsupportedDocumentsAllowed": false,
+            "secondSideWithNoExtractableDataSkipped": true,
+            "passportDataPageScanOnly": true,
+            "faceImageExtractionEnabled": false,
+            "faceImagePresenceMandatory": false,
+            "signatureImageExtractionEnabled": false,
+            "signatureImagePresenceMandatory": false,
+            "inputImageReturnEnabled": false,
+            "documentImageReturnEnabled": false,
+            "inputImageMargin": 0,
+            "dotsPerInch": 250,
+            "extensionFactor": 0,
+            "blurSensitivityLevel": "mid",
+            "glareSensitivityLevel": "mid",
+            "tiltSensitivityLevel": "mid",
+            "imageWithPoorLightingRejected": true,
+            "inputImageSelectionStrategy": "balanced"
+          },
+          "barcodeModule": {
+            "presenceMandatory": false,
+            "barcodeImageReturnEnabled": false,
+            "pdf417ScanningEnabled": true,
+            "qrScanningEnabled": true,
+            "upceScanningEnabled": false,
+            "upcaScanningEnabled": false,
+            "code128ScanningEnabled": false,
+            "code39ScanningEnabled": false,
+            "ean8ScanningEnabled": false,
+            "ean13ScanningEnabled": false,
+            "itfScanningEnabled": false,
+            "dataMatrixScanningEnabled": false,
+            "aztecScanningEnabled": false
+          },
+          "mrzModule": {
+            "presenceMandatory": false
+          },
+          "vizModule": {
+            "presenceMandatory": false,
+            "characterValidationEnabled": true
+          },
+          "maxAllowedMismatchesPerField": 0
+        }
+      }
+    },
+    {
+      "useCase": {
+        "scenario": "general",
+        "quality": "high-speed",
+        "captureEnvironment": "hand-held"
+      },
+      "settings": {
+        "inputImageSource": "video",
+        "scanningMode": "automatic",
+        "scanningSettings": {
+          "documentCaptureModule": {
+            "cropType": "not-cropped",
+            "unsupportedDocumentsAllowed": false,
+            "secondSideWithNoExtractableDataSkipped": true,
+            "passportDataPageScanOnly": true,
+            "faceImageExtractionEnabled": false,
+            "faceImagePresenceMandatory": false,
+            "signatureImageExtractionEnabled": false,
+            "signatureImagePresenceMandatory": false,
+            "inputImageReturnEnabled": false,
+            "documentImageReturnEnabled": false,
+            "dotsPerInch": 250,
+            "extensionFactor": 0,
+            "blurSensitivityLevel": "low",
+            "glareSensitivityLevel": "low",
+            "tiltSensitivityLevel": "low",
+            "imageWithPoorLightingRejected": true,
+            "inputImageSelectionStrategy": "optimize-for-speed"
+          },
+          "barcodeModule": {
+            "presenceMandatory": false,
+            "barcodeImageReturnEnabled": false,
+            "pdf417ScanningEnabled": true,
+            "qrScanningEnabled": true,
+            "upceScanningEnabled": false,
+            "upcaScanningEnabled": false,
+            "code128ScanningEnabled": false,
+            "code39ScanningEnabled": false,
+            "ean8ScanningEnabled": false,
+            "ean13ScanningEnabled": false,
+            "itfScanningEnabled": false,
+            "dataMatrixScanningEnabled": false,
+            "aztecScanningEnabled": false
+          },
+          "mrzModule": {
+            "presenceMandatory": false
+          },
+          "vizModule": {
+            "presenceMandatory": false,
+            "characterValidationEnabled": true
+          },
+          "maxAllowedMismatchesPerField": 0
+        }
+      }
+    },
+    {
+      "useCase": {
+        "scenario": "general",
+        "quality": "high-speed",
+        "captureEnvironment": "stationary"
+      },
+      "settings": {
+        "inputImageSource": "video",
+        "scanningMode": "automatic",
+        "scanningSettings": {
+          "documentCaptureModule": {
+            "cropType": "not-cropped",
+            "unsupportedDocumentsAllowed": false,
+            "secondSideWithNoExtractableDataSkipped": true,
+            "passportDataPageScanOnly": true,
+            "faceImageExtractionEnabled": false,
+            "faceImagePresenceMandatory": false,
+            "signatureImageExtractionEnabled": false,
+            "signatureImagePresenceMandatory": false,
+            "inputImageReturnEnabled": false,
+            "documentImageReturnEnabled": false,
+            "inputImageMargin": 0,
+            "dotsPerInch": 250,
+            "extensionFactor": 0,
+            "blurSensitivityLevel": "low",
+            "glareSensitivityLevel": "low",
+            "tiltSensitivityLevel": "low",
+            "imageWithPoorLightingRejected": true,
+            "inputImageSelectionStrategy": "optimize-for-speed"
+          },
+          "barcodeModule": {
+            "presenceMandatory": false,
+            "barcodeImageReturnEnabled": false,
+            "pdf417ScanningEnabled": true,
+            "qrScanningEnabled": true,
+            "upceScanningEnabled": false,
+            "upcaScanningEnabled": false,
+            "code128ScanningEnabled": false,
+            "code39ScanningEnabled": false,
+            "ean8ScanningEnabled": false,
+            "ean13ScanningEnabled": false,
+            "itfScanningEnabled": false,
+            "dataMatrixScanningEnabled": false,
+            "aztecScanningEnabled": false
+          },
+          "mrzModule": {
+            "presenceMandatory": false
+          },
+          "vizModule": {
+            "presenceMandatory": false,
+            "characterValidationEnabled": true
+          },
+          "maxAllowedMismatchesPerField": 0
+        }
+      }
+    },
+    {
+      "useCase": {
+        "scenario": "general",
+        "quality": "high-accuracy",
+        "captureEnvironment": "hand-held"
+      },
+      "settings": {
+        "inputImageSource": "video",
+        "scanningMode": "automatic",
+        "scanningSettings": {
+          "documentCaptureModule": {
+            "cropType": "not-cropped",
+            "unsupportedDocumentsAllowed": false,
+            "secondSideWithNoExtractableDataSkipped": true,
+            "passportDataPageScanOnly": true,
+            "faceImageExtractionEnabled": true,
+            "faceImagePresenceMandatory": true,
+            "signatureImageExtractionEnabled": false,
+            "signatureImagePresenceMandatory": false,
+            "inputImageReturnEnabled": false,
+            "documentImageReturnEnabled": false,
+            "dotsPerInch": 400,
+            "extensionFactor": 0,
+            "blurSensitivityLevel": "high",
+            "glareSensitivityLevel": "high",
+            "tiltSensitivityLevel": "high",
+            "imageWithPoorLightingRejected": true,
+            "inputImageSelectionStrategy": "optimize-for-quality"
+          },
+          "barcodeModule": {
+            "presenceMandatory": false,
+            "barcodeImageReturnEnabled": false,
+            "pdf417ScanningEnabled": true,
+            "qrScanningEnabled": true,
+            "upceScanningEnabled": false,
+            "upcaScanningEnabled": false,
+            "code128ScanningEnabled": false,
+            "code39ScanningEnabled": false,
+            "ean8ScanningEnabled": false,
+            "ean13ScanningEnabled": false,
+            "itfScanningEnabled": false,
+            "dataMatrixScanningEnabled": false,
+            "aztecScanningEnabled": false
+          },
+          "mrzModule": {
+            "presenceMandatory": false
+          },
+          "vizModule": {
+            "presenceMandatory": false,
+            "characterValidationEnabled": true,
+            "resultAggregationEnabled": false
+          },
+          "maxAllowedMismatchesPerField": 0
+        }
+      }
+    },
+    {
+      "useCase": {
+        "scenario": "general",
+        "quality": "high-accuracy",
+        "captureEnvironment": "stationary"
+      },
+      "settings": {
+        "inputImageSource": "video",
+        "scanningMode": "automatic",
+        "scanningSettings": {
+          "documentCaptureModule": {
+            "cropType": "not-cropped",
+            "unsupportedDocumentsAllowed": false,
+            "secondSideWithNoExtractableDataSkipped": true,
+            "passportDataPageScanOnly": true,
+            "faceImageExtractionEnabled": true,
+            "faceImagePresenceMandatory": true,
+            "signatureImageExtractionEnabled": false,
+            "signatureImagePresenceMandatory": false,
+            "inputImageReturnEnabled": false,
+            "documentImageReturnEnabled": false,
+            "inputImageMargin": 0,
+            "dotsPerInch": 400,
+            "extensionFactor": 0,
+            "blurSensitivityLevel": "high",
+            "glareSensitivityLevel": "high",
+            "tiltSensitivityLevel": "high",
+            "imageWithPoorLightingRejected": true,
+            "inputImageSelectionStrategy": "optimize-for-quality"
+          },
+          "barcodeModule": {
+            "presenceMandatory": false,
+            "barcodeImageReturnEnabled": false,
+            "pdf417ScanningEnabled": true,
+            "qrScanningEnabled": true,
+            "upceScanningEnabled": false,
+            "upcaScanningEnabled": false,
+            "code128ScanningEnabled": false,
+            "code39ScanningEnabled": false,
+            "ean8ScanningEnabled": false,
+            "ean13ScanningEnabled": false,
+            "itfScanningEnabled": false,
+            "dataMatrixScanningEnabled": false,
+            "aztecScanningEnabled": false
+          },
+          "mrzModule": {
+            "presenceMandatory": false
+          },
+          "vizModule": {
+            "presenceMandatory": false,
+            "characterValidationEnabled": true,
+            "resultAggregationEnabled": false
+          },
+          "maxAllowedMismatchesPerField": 0
+        }
+      }
+    },
+    {
+      "useCase": {
+        "scenario": "general",
+        "quality": "permissive",
+        "captureEnvironment": "hand-held"
+      },
+      "settings": {
+        "inputImageSource": "video",
+        "scanningMode": "automatic",
+        "scanningSettings": {
+          "documentCaptureModule": {
+            "cropType": "not-cropped",
+            "unsupportedDocumentsAllowed": false,
+            "secondSideWithNoExtractableDataSkipped": true,
+            "passportDataPageScanOnly": true,
+            "faceImageExtractionEnabled": false,
+            "faceImagePresenceMandatory": false,
+            "signatureImageExtractionEnabled": false,
+            "signatureImagePresenceMandatory": false,
+            "inputImageReturnEnabled": false,
+            "documentImageReturnEnabled": false,
+            "dotsPerInch": 250,
+            "extensionFactor": 0,
+            "blurSensitivityLevel": "low",
+            "imageWithBlurRejected": false,
+            "glareSensitivityLevel": "low",
+            "imageWithGlareRejected": false,
+            "tiltSensitivityLevel": "low",
+            "imageWithPoorLightingRejected": false,
+            "imageWithHandOcclusionRejected": false,
+            "inputImageSelectionStrategy": "single-image"
+          },
+          "barcodeModule": {
+            "presenceMandatory": false,
+            "barcodeImageReturnEnabled": false,
+            "pdf417ScanningEnabled": true,
+            "qrScanningEnabled": true,
+            "upceScanningEnabled": false,
+            "upcaScanningEnabled": false,
+            "code128ScanningEnabled": false,
+            "code39ScanningEnabled": false,
+            "ean8ScanningEnabled": false,
+            "ean13ScanningEnabled": false,
+            "itfScanningEnabled": false,
+            "dataMatrixScanningEnabled": false,
+            "aztecScanningEnabled": false
+          },
+          "mrzModule": {
+            "presenceMandatory": false
+          },
+          "vizModule": {
+            "presenceMandatory": false,
+            "characterValidationEnabled": true
+          },
+          "maxAllowedMismatchesPerField": 0
+        }
+      }
+    },
+    {
+      "useCase": {
+        "scenario": "general",
+        "quality": "permissive",
+        "captureEnvironment": "stationary"
+      },
+      "settings": {
+        "inputImageSource": "video",
+        "scanningMode": "automatic",
+        "scanningSettings": {
+          "documentCaptureModule": {
+            "cropType": "not-cropped",
+            "unsupportedDocumentsAllowed": false,
+            "secondSideWithNoExtractableDataSkipped": true,
+            "passportDataPageScanOnly": true,
+            "faceImageExtractionEnabled": false,
+            "faceImagePresenceMandatory": false,
+            "signatureImageExtractionEnabled": false,
+            "signatureImagePresenceMandatory": false,
+            "inputImageReturnEnabled": false,
+            "documentImageReturnEnabled": false,
+            "inputImageMargin": 0,
+            "dotsPerInch": 250,
+            "extensionFactor": 0,
+            "blurSensitivityLevel": "low",
+            "imageWithBlurRejected": false,
+            "glareSensitivityLevel": "low",
+            "imageWithGlareRejected": false,
+            "tiltSensitivityLevel": "low",
+            "imageWithPoorLightingRejected": false,
+            "imageWithHandOcclusionRejected": false,
+            "inputImageSelectionStrategy": "single-image"
+          },
+          "barcodeModule": {
+            "presenceMandatory": false,
+            "barcodeImageReturnEnabled": false,
+            "pdf417ScanningEnabled": true,
+            "qrScanningEnabled": true,
+            "upceScanningEnabled": false,
+            "upcaScanningEnabled": false,
+            "code128ScanningEnabled": false,
+            "code39ScanningEnabled": false,
+            "ean8ScanningEnabled": false,
+            "ean13ScanningEnabled": false,
+            "itfScanningEnabled": false,
+            "dataMatrixScanningEnabled": false,
+            "aztecScanningEnabled": false
+          },
+          "mrzModule": {
+            "presenceMandatory": false
+          },
+          "vizModule": {
+            "presenceMandatory": false,
+            "characterValidationEnabled": true
+          },
+          "maxAllowedMismatchesPerField": 0
+        }
+      }
+    },
+    {
+      "useCase": {
+        "scenario": "mrz-mandatory",
+        "quality": "balanced",
+        "captureEnvironment": "hand-held"
+      },
+      "settings": {
+        "inputImageSource": "video",
+        "scanningMode": "automatic",
+        "scanningSettings": {
+          "documentCaptureModule": {
+            "cropType": "not-cropped",
+            "unsupportedDocumentsAllowed": false,
+            "secondSideWithNoExtractableDataSkipped": true,
+            "passportDataPageScanOnly": true,
+            "faceImageExtractionEnabled": false,
+            "faceImagePresenceMandatory": false,
+            "signatureImageExtractionEnabled": false,
+            "signatureImagePresenceMandatory": false,
+            "inputImageReturnEnabled": false,
+            "documentImageReturnEnabled": false,
+            "dotsPerInch": 250,
+            "extensionFactor": 0,
+            "blurSensitivityLevel": "mid",
+            "glareSensitivityLevel": "mid",
+            "tiltSensitivityLevel": "mid",
+            "imageWithPoorLightingRejected": true,
+            "inputImageSelectionStrategy": "balanced"
+          },
+          "barcodeModule": {
+            "presenceMandatory": false,
+            "barcodeImageReturnEnabled": false,
+            "pdf417ScanningEnabled": true,
+            "qrScanningEnabled": true,
+            "upceScanningEnabled": false,
+            "upcaScanningEnabled": false,
+            "code128ScanningEnabled": false,
+            "code39ScanningEnabled": false,
+            "ean8ScanningEnabled": false,
+            "ean13ScanningEnabled": false,
+            "itfScanningEnabled": false,
+            "dataMatrixScanningEnabled": false,
+            "aztecScanningEnabled": false
+          },
+          "mrzModule": {
+            "presenceMandatory": true
+          },
+          "vizModule": {
+            "presenceMandatory": false,
+            "characterValidationEnabled": true
+          },
+          "maxAllowedMismatchesPerField": 0
+        }
+      }
+    },
+    {
+      "useCase": {
+        "scenario": "mrz-mandatory",
+        "quality": "balanced",
+        "captureEnvironment": "stationary"
+      },
+      "settings": {
+        "inputImageSource": "video",
+        "scanningMode": "automatic",
+        "scanningSettings": {
+          "documentCaptureModule": {
+            "cropType": "not-cropped",
+            "unsupportedDocumentsAllowed": false,
+            "secondSideWithNoExtractableDataSkipped": true,
+            "passportDataPageScanOnly": true,
+            "faceImageExtractionEnabled": false,
+            "faceImagePresenceMandatory": false,
+            "signatureImageExtractionEnabled": false,
+            "signatureImagePresenceMandatory": false,
+            "inputImageReturnEnabled": false,
+            "documentImageReturnEnabled": false,
+            "inputImageMargin": 0,
+            "dotsPerInch": 250,
+            "extensionFactor": 0,
+            "blurSensitivityLevel": "mid",
+            "glareSensitivityLevel": "mid",
+            "tiltSensitivityLevel": "mid",
+            "imageWithPoorLightingRejected": true,
+            "inputImageSelectionStrategy": "balanced"
+          },
+          "barcodeModule": {
+            "presenceMandatory": false,
+            "barcodeImageReturnEnabled": false,
+            "pdf417ScanningEnabled": true,
+            "qrScanningEnabled": true,
+            "upceScanningEnabled": false,
+            "upcaScanningEnabled": false,
+            "code128ScanningEnabled": false,
+            "code39ScanningEnabled": false,
+            "ean8ScanningEnabled": false,
+            "ean13ScanningEnabled": false,
+            "itfScanningEnabled": false,
+            "dataMatrixScanningEnabled": false,
+            "aztecScanningEnabled": false
+          },
+          "mrzModule": {
+            "presenceMandatory": true
+          },
+          "vizModule": {
+            "presenceMandatory": false,
+            "characterValidationEnabled": true
+          },
+          "maxAllowedMismatchesPerField": 0
+        }
+      }
+    },
+    {
+      "useCase": {
+        "scenario": "mrz-mandatory",
+        "quality": "high-speed",
+        "captureEnvironment": "hand-held"
+      },
+      "settings": {
+        "inputImageSource": "video",
+        "scanningMode": "automatic",
+        "scanningSettings": {
+          "documentCaptureModule": {
+            "cropType": "not-cropped",
+            "unsupportedDocumentsAllowed": false,
+            "secondSideWithNoExtractableDataSkipped": true,
+            "passportDataPageScanOnly": true,
+            "faceImageExtractionEnabled": false,
+            "faceImagePresenceMandatory": false,
+            "signatureImageExtractionEnabled": false,
+            "signatureImagePresenceMandatory": false,
+            "inputImageReturnEnabled": false,
+            "documentImageReturnEnabled": false,
+            "dotsPerInch": 250,
+            "extensionFactor": 0,
+            "blurSensitivityLevel": "low",
+            "glareSensitivityLevel": "low",
+            "tiltSensitivityLevel": "low",
+            "imageWithPoorLightingRejected": true,
+            "inputImageSelectionStrategy": "optimize-for-speed"
+          },
+          "barcodeModule": {
+            "presenceMandatory": false,
+            "barcodeImageReturnEnabled": false,
+            "pdf417ScanningEnabled": true,
+            "qrScanningEnabled": true,
+            "upceScanningEnabled": false,
+            "upcaScanningEnabled": false,
+            "code128ScanningEnabled": false,
+            "code39ScanningEnabled": false,
+            "ean8ScanningEnabled": false,
+            "ean13ScanningEnabled": false,
+            "itfScanningEnabled": false,
+            "dataMatrixScanningEnabled": false,
+            "aztecScanningEnabled": false
+          },
+          "mrzModule": {
+            "presenceMandatory": true
+          },
+          "vizModule": {
+            "presenceMandatory": false,
+            "characterValidationEnabled": true
+          },
+          "maxAllowedMismatchesPerField": 0
+        }
+      }
+    },
+    {
+      "useCase": {
+        "scenario": "mrz-mandatory",
+        "quality": "high-speed",
+        "captureEnvironment": "stationary"
+      },
+      "settings": {
+        "inputImageSource": "video",
+        "scanningMode": "automatic",
+        "scanningSettings": {
+          "documentCaptureModule": {
+            "cropType": "not-cropped",
+            "unsupportedDocumentsAllowed": false,
+            "secondSideWithNoExtractableDataSkipped": true,
+            "passportDataPageScanOnly": true,
+            "faceImageExtractionEnabled": false,
+            "faceImagePresenceMandatory": false,
+            "signatureImageExtractionEnabled": false,
+            "signatureImagePresenceMandatory": false,
+            "inputImageReturnEnabled": false,
+            "documentImageReturnEnabled": false,
+            "inputImageMargin": 0,
+            "dotsPerInch": 250,
+            "extensionFactor": 0,
+            "blurSensitivityLevel": "low",
+            "glareSensitivityLevel": "low",
+            "tiltSensitivityLevel": "low",
+            "imageWithPoorLightingRejected": true,
+            "inputImageSelectionStrategy": "optimize-for-speed"
+          },
+          "barcodeModule": {
+            "presenceMandatory": false,
+            "barcodeImageReturnEnabled": false,
+            "pdf417ScanningEnabled": true,
+            "qrScanningEnabled": true,
+            "upceScanningEnabled": false,
+            "upcaScanningEnabled": false,
+            "code128ScanningEnabled": false,
+            "code39ScanningEnabled": false,
+            "ean8ScanningEnabled": false,
+            "ean13ScanningEnabled": false,
+            "itfScanningEnabled": false,
+            "dataMatrixScanningEnabled": false,
+            "aztecScanningEnabled": false
+          },
+          "mrzModule": {
+            "presenceMandatory": true
+          },
+          "vizModule": {
+            "presenceMandatory": false,
+            "characterValidationEnabled": true
+          },
+          "maxAllowedMismatchesPerField": 0
+        }
+      }
+    },
+    {
+      "useCase": {
+        "scenario": "mrz-mandatory",
+        "quality": "high-accuracy",
+        "captureEnvironment": "hand-held"
+      },
+      "settings": {
+        "inputImageSource": "video",
+        "scanningMode": "automatic",
+        "scanningSettings": {
+          "documentCaptureModule": {
+            "cropType": "not-cropped",
+            "unsupportedDocumentsAllowed": false,
+            "secondSideWithNoExtractableDataSkipped": true,
+            "passportDataPageScanOnly": true,
+            "faceImageExtractionEnabled": true,
+            "faceImagePresenceMandatory": true,
+            "signatureImageExtractionEnabled": false,
+            "signatureImagePresenceMandatory": false,
+            "inputImageReturnEnabled": false,
+            "documentImageReturnEnabled": false,
+            "dotsPerInch": 400,
+            "extensionFactor": 0,
+            "blurSensitivityLevel": "high",
+            "glareSensitivityLevel": "high",
+            "tiltSensitivityLevel": "high",
+            "imageWithPoorLightingRejected": true,
+            "inputImageSelectionStrategy": "optimize-for-quality"
+          },
+          "barcodeModule": {
+            "presenceMandatory": false,
+            "barcodeImageReturnEnabled": false,
+            "pdf417ScanningEnabled": true,
+            "qrScanningEnabled": true,
+            "upceScanningEnabled": false,
+            "upcaScanningEnabled": false,
+            "code128ScanningEnabled": false,
+            "code39ScanningEnabled": false,
+            "ean8ScanningEnabled": false,
+            "ean13ScanningEnabled": false,
+            "itfScanningEnabled": false,
+            "dataMatrixScanningEnabled": false,
+            "aztecScanningEnabled": false
+          },
+          "mrzModule": {
+            "presenceMandatory": true
+          },
+          "vizModule": {
+            "presenceMandatory": false,
+            "characterValidationEnabled": true,
+            "resultAggregationEnabled": false
+          },
+          "maxAllowedMismatchesPerField": 0
+        }
+      }
+    },
+    {
+      "useCase": {
+        "scenario": "mrz-mandatory",
+        "quality": "high-accuracy",
+        "captureEnvironment": "stationary"
+      },
+      "settings": {
+        "inputImageSource": "video",
+        "scanningMode": "automatic",
+        "scanningSettings": {
+          "documentCaptureModule": {
+            "cropType": "not-cropped",
+            "unsupportedDocumentsAllowed": false,
+            "secondSideWithNoExtractableDataSkipped": true,
+            "passportDataPageScanOnly": true,
+            "faceImageExtractionEnabled": true,
+            "faceImagePresenceMandatory": true,
+            "signatureImageExtractionEnabled": false,
+            "signatureImagePresenceMandatory": false,
+            "inputImageReturnEnabled": false,
+            "documentImageReturnEnabled": false,
+            "inputImageMargin": 0,
+            "dotsPerInch": 400,
+            "extensionFactor": 0,
+            "blurSensitivityLevel": "high",
+            "glareSensitivityLevel": "high",
+            "tiltSensitivityLevel": "high",
+            "imageWithPoorLightingRejected": true,
+            "inputImageSelectionStrategy": "optimize-for-quality"
+          },
+          "barcodeModule": {
+            "presenceMandatory": false,
+            "barcodeImageReturnEnabled": false,
+            "pdf417ScanningEnabled": true,
+            "qrScanningEnabled": true,
+            "upceScanningEnabled": false,
+            "upcaScanningEnabled": false,
+            "code128ScanningEnabled": false,
+            "code39ScanningEnabled": false,
+            "ean8ScanningEnabled": false,
+            "ean13ScanningEnabled": false,
+            "itfScanningEnabled": false,
+            "dataMatrixScanningEnabled": false,
+            "aztecScanningEnabled": false
+          },
+          "mrzModule": {
+            "presenceMandatory": true
+          },
+          "vizModule": {
+            "presenceMandatory": false,
+            "characterValidationEnabled": true,
+            "resultAggregationEnabled": false
+          },
+          "maxAllowedMismatchesPerField": 0
+        }
+      }
+    },
+    {
+      "useCase": {
+        "scenario": "mrz-mandatory",
+        "quality": "permissive",
+        "captureEnvironment": "hand-held"
+      },
+      "settings": {
+        "inputImageSource": "video",
+        "scanningMode": "automatic",
+        "scanningSettings": {
+          "documentCaptureModule": {
+            "cropType": "not-cropped",
+            "unsupportedDocumentsAllowed": false,
+            "secondSideWithNoExtractableDataSkipped": true,
+            "passportDataPageScanOnly": true,
+            "faceImageExtractionEnabled": false,
+            "faceImagePresenceMandatory": false,
+            "signatureImageExtractionEnabled": false,
+            "signatureImagePresenceMandatory": false,
+            "inputImageReturnEnabled": false,
+            "documentImageReturnEnabled": false,
+            "dotsPerInch": 250,
+            "extensionFactor": 0,
+            "blurSensitivityLevel": "low",
+            "imageWithBlurRejected": false,
+            "glareSensitivityLevel": "low",
+            "imageWithGlareRejected": false,
+            "tiltSensitivityLevel": "low",
+            "imageWithPoorLightingRejected": false,
+            "imageWithHandOcclusionRejected": false,
+            "inputImageSelectionStrategy": "single-image"
+          },
+          "barcodeModule": {
+            "presenceMandatory": false,
+            "barcodeImageReturnEnabled": false,
+            "pdf417ScanningEnabled": true,
+            "qrScanningEnabled": true,
+            "upceScanningEnabled": false,
+            "upcaScanningEnabled": false,
+            "code128ScanningEnabled": false,
+            "code39ScanningEnabled": false,
+            "ean8ScanningEnabled": false,
+            "ean13ScanningEnabled": false,
+            "itfScanningEnabled": false,
+            "dataMatrixScanningEnabled": false,
+            "aztecScanningEnabled": false
+          },
+          "mrzModule": {
+            "presenceMandatory": true
+          },
+          "vizModule": {
+            "presenceMandatory": false,
+            "characterValidationEnabled": true
+          },
+          "maxAllowedMismatchesPerField": 0
+        }
+      }
+    },
+    {
+      "useCase": {
+        "scenario": "mrz-mandatory",
+        "quality": "permissive",
+        "captureEnvironment": "stationary"
+      },
+      "settings": {
+        "inputImageSource": "video",
+        "scanningMode": "automatic",
+        "scanningSettings": {
+          "documentCaptureModule": {
+            "cropType": "not-cropped",
+            "unsupportedDocumentsAllowed": false,
+            "secondSideWithNoExtractableDataSkipped": true,
+            "passportDataPageScanOnly": true,
+            "faceImageExtractionEnabled": false,
+            "faceImagePresenceMandatory": false,
+            "signatureImageExtractionEnabled": false,
+            "signatureImagePresenceMandatory": false,
+            "inputImageReturnEnabled": false,
+            "documentImageReturnEnabled": false,
+            "inputImageMargin": 0,
+            "dotsPerInch": 250,
+            "extensionFactor": 0,
+            "blurSensitivityLevel": "low",
+            "imageWithBlurRejected": false,
+            "glareSensitivityLevel": "low",
+            "imageWithGlareRejected": false,
+            "tiltSensitivityLevel": "low",
+            "imageWithPoorLightingRejected": false,
+            "imageWithHandOcclusionRejected": false,
+            "inputImageSelectionStrategy": "single-image"
+          },
+          "barcodeModule": {
+            "presenceMandatory": false,
+            "barcodeImageReturnEnabled": false,
+            "pdf417ScanningEnabled": true,
+            "qrScanningEnabled": true,
+            "upceScanningEnabled": false,
+            "upcaScanningEnabled": false,
+            "code128ScanningEnabled": false,
+            "code39ScanningEnabled": false,
+            "ean8ScanningEnabled": false,
+            "ean13ScanningEnabled": false,
+            "itfScanningEnabled": false,
+            "dataMatrixScanningEnabled": false,
+            "aztecScanningEnabled": false
+          },
+          "mrzModule": {
+            "presenceMandatory": true
+          },
+          "vizModule": {
+            "presenceMandatory": false,
+            "characterValidationEnabled": true
+          },
+          "maxAllowedMismatchesPerField": 0
+        }
+      }
+    },
+    {
+      "useCase": {
+        "scenario": "mrz-only",
+        "quality": "balanced",
+        "captureEnvironment": "hand-held"
+      },
+      "settings": {
+        "inputImageSource": "video",
+        "scanningMode": "single",
+        "scanningSettings": {
+          "documentCaptureModule": {
+            "cropType": "not-cropped",
+            "unsupportedDocumentsAllowed": false,
+            "secondSideWithNoExtractableDataSkipped": true,
+            "passportDataPageScanOnly": true,
+            "faceImageExtractionEnabled": false,
+            "faceImagePresenceMandatory": false,
+            "signatureImageExtractionEnabled": false,
+            "signatureImagePresenceMandatory": false,
+            "inputImageReturnEnabled": false,
+            "documentImageReturnEnabled": false,
+            "dotsPerInch": 250,
+            "extensionFactor": 0,
+            "blurSensitivityLevel": "mid",
+            "glareSensitivityLevel": "mid",
+            "tiltSensitivityLevel": "mid",
+            "imageWithPoorLightingRejected": true,
+            "inputImageSelectionStrategy": "balanced"
+          },
+          "barcodeModule": null,
+          "mrzModule": {
+            "presenceMandatory": true
+          },
+          "vizModule": null,
+          "maxAllowedMismatchesPerField": 0
+        }
+      }
+    },
+    {
+      "useCase": {
+        "scenario": "mrz-only",
+        "quality": "balanced",
+        "captureEnvironment": "stationary"
+      },
+      "settings": {
+        "inputImageSource": "video",
+        "scanningMode": "single",
+        "scanningSettings": {
+          "documentCaptureModule": {
+            "cropType": "not-cropped",
+            "unsupportedDocumentsAllowed": false,
+            "secondSideWithNoExtractableDataSkipped": true,
+            "passportDataPageScanOnly": true,
+            "faceImageExtractionEnabled": false,
+            "faceImagePresenceMandatory": false,
+            "signatureImageExtractionEnabled": false,
+            "signatureImagePresenceMandatory": false,
+            "inputImageReturnEnabled": false,
+            "documentImageReturnEnabled": false,
+            "inputImageMargin": 0,
+            "dotsPerInch": 250,
+            "extensionFactor": 0,
+            "blurSensitivityLevel": "mid",
+            "glareSensitivityLevel": "mid",
+            "tiltSensitivityLevel": "mid",
+            "imageWithPoorLightingRejected": true,
+            "inputImageSelectionStrategy": "balanced"
+          },
+          "barcodeModule": null,
+          "mrzModule": {
+            "presenceMandatory": true
+          },
+          "vizModule": null,
+          "maxAllowedMismatchesPerField": 0
+        }
+      }
+    },
+    {
+      "useCase": {
+        "scenario": "mrz-only",
+        "quality": "high-speed",
+        "captureEnvironment": "hand-held"
+      },
+      "settings": {
+        "inputImageSource": "video",
+        "scanningMode": "single",
+        "scanningSettings": {
+          "documentCaptureModule": {
+            "cropType": "not-cropped",
+            "unsupportedDocumentsAllowed": false,
+            "secondSideWithNoExtractableDataSkipped": true,
+            "passportDataPageScanOnly": true,
+            "faceImageExtractionEnabled": false,
+            "faceImagePresenceMandatory": false,
+            "signatureImageExtractionEnabled": false,
+            "signatureImagePresenceMandatory": false,
+            "inputImageReturnEnabled": false,
+            "documentImageReturnEnabled": false,
+            "dotsPerInch": 250,
+            "extensionFactor": 0,
+            "blurSensitivityLevel": "low",
+            "glareSensitivityLevel": "low",
+            "tiltSensitivityLevel": "low",
+            "imageWithPoorLightingRejected": true,
+            "inputImageSelectionStrategy": "optimize-for-speed"
+          },
+          "barcodeModule": null,
+          "mrzModule": {
+            "presenceMandatory": true
+          },
+          "vizModule": null,
+          "maxAllowedMismatchesPerField": 0
+        }
+      }
+    },
+    {
+      "useCase": {
+        "scenario": "mrz-only",
+        "quality": "high-speed",
+        "captureEnvironment": "stationary"
+      },
+      "settings": {
+        "inputImageSource": "video",
+        "scanningMode": "single",
+        "scanningSettings": {
+          "documentCaptureModule": {
+            "cropType": "not-cropped",
+            "unsupportedDocumentsAllowed": false,
+            "secondSideWithNoExtractableDataSkipped": true,
+            "passportDataPageScanOnly": true,
+            "faceImageExtractionEnabled": false,
+            "faceImagePresenceMandatory": false,
+            "signatureImageExtractionEnabled": false,
+            "signatureImagePresenceMandatory": false,
+            "inputImageReturnEnabled": false,
+            "documentImageReturnEnabled": false,
+            "inputImageMargin": 0,
+            "dotsPerInch": 250,
+            "extensionFactor": 0,
+            "blurSensitivityLevel": "low",
+            "glareSensitivityLevel": "low",
+            "tiltSensitivityLevel": "low",
+            "imageWithPoorLightingRejected": true,
+            "inputImageSelectionStrategy": "optimize-for-speed"
+          },
+          "barcodeModule": null,
+          "mrzModule": {
+            "presenceMandatory": true
+          },
+          "vizModule": null,
+          "maxAllowedMismatchesPerField": 0
+        }
+      }
+    },
+    {
+      "useCase": {
+        "scenario": "mrz-only",
+        "quality": "high-accuracy",
+        "captureEnvironment": "hand-held"
+      },
+      "settings": {
+        "inputImageSource": "video",
+        "scanningMode": "single",
+        "scanningSettings": {
+          "documentCaptureModule": {
+            "cropType": "not-cropped",
+            "unsupportedDocumentsAllowed": false,
+            "secondSideWithNoExtractableDataSkipped": true,
+            "passportDataPageScanOnly": true,
+            "faceImageExtractionEnabled": true,
+            "faceImagePresenceMandatory": true,
+            "signatureImageExtractionEnabled": false,
+            "signatureImagePresenceMandatory": false,
+            "inputImageReturnEnabled": false,
+            "documentImageReturnEnabled": false,
+            "dotsPerInch": 400,
+            "extensionFactor": 0,
+            "blurSensitivityLevel": "high",
+            "glareSensitivityLevel": "high",
+            "tiltSensitivityLevel": "high",
+            "imageWithPoorLightingRejected": true,
+            "inputImageSelectionStrategy": "optimize-for-quality"
+          },
+          "barcodeModule": null,
+          "mrzModule": {
+            "presenceMandatory": true
+          },
+          "vizModule": null,
+          "maxAllowedMismatchesPerField": 0
+        }
+      }
+    },
+    {
+      "useCase": {
+        "scenario": "mrz-only",
+        "quality": "high-accuracy",
+        "captureEnvironment": "stationary"
+      },
+      "settings": {
+        "inputImageSource": "video",
+        "scanningMode": "single",
+        "scanningSettings": {
+          "documentCaptureModule": {
+            "cropType": "not-cropped",
+            "unsupportedDocumentsAllowed": false,
+            "secondSideWithNoExtractableDataSkipped": true,
+            "passportDataPageScanOnly": true,
+            "faceImageExtractionEnabled": true,
+            "faceImagePresenceMandatory": true,
+            "signatureImageExtractionEnabled": false,
+            "signatureImagePresenceMandatory": false,
+            "inputImageReturnEnabled": false,
+            "documentImageReturnEnabled": false,
+            "inputImageMargin": 0,
+            "dotsPerInch": 400,
+            "extensionFactor": 0,
+            "blurSensitivityLevel": "high",
+            "glareSensitivityLevel": "high",
+            "tiltSensitivityLevel": "high",
+            "imageWithPoorLightingRejected": true,
+            "inputImageSelectionStrategy": "optimize-for-quality"
+          },
+          "barcodeModule": null,
+          "mrzModule": {
+            "presenceMandatory": true
+          },
+          "vizModule": null,
+          "maxAllowedMismatchesPerField": 0
+        }
+      }
+    },
+    {
+      "useCase": {
+        "scenario": "mrz-only",
+        "quality": "permissive",
+        "captureEnvironment": "hand-held"
+      },
+      "settings": {
+        "inputImageSource": "video",
+        "scanningMode": "single",
+        "scanningSettings": {
+          "documentCaptureModule": {
+            "cropType": "not-cropped",
+            "unsupportedDocumentsAllowed": false,
+            "secondSideWithNoExtractableDataSkipped": true,
+            "passportDataPageScanOnly": true,
+            "faceImageExtractionEnabled": false,
+            "faceImagePresenceMandatory": false,
+            "signatureImageExtractionEnabled": false,
+            "signatureImagePresenceMandatory": false,
+            "inputImageReturnEnabled": false,
+            "documentImageReturnEnabled": false,
+            "dotsPerInch": 250,
+            "extensionFactor": 0,
+            "blurSensitivityLevel": "low",
+            "imageWithBlurRejected": false,
+            "glareSensitivityLevel": "low",
+            "imageWithGlareRejected": false,
+            "tiltSensitivityLevel": "low",
+            "imageWithPoorLightingRejected": false,
+            "imageWithHandOcclusionRejected": false,
+            "inputImageSelectionStrategy": "single-image"
+          },
+          "barcodeModule": null,
+          "mrzModule": {
+            "presenceMandatory": true
+          },
+          "vizModule": null,
+          "maxAllowedMismatchesPerField": 0
+        }
+      }
+    },
+    {
+      "useCase": {
+        "scenario": "mrz-only",
+        "quality": "permissive",
+        "captureEnvironment": "stationary"
+      },
+      "settings": {
+        "inputImageSource": "video",
+        "scanningMode": "single",
+        "scanningSettings": {
+          "documentCaptureModule": {
+            "cropType": "not-cropped",
+            "unsupportedDocumentsAllowed": false,
+            "secondSideWithNoExtractableDataSkipped": true,
+            "passportDataPageScanOnly": true,
+            "faceImageExtractionEnabled": false,
+            "faceImagePresenceMandatory": false,
+            "signatureImageExtractionEnabled": false,
+            "signatureImagePresenceMandatory": false,
+            "inputImageReturnEnabled": false,
+            "documentImageReturnEnabled": false,
+            "inputImageMargin": 0,
+            "dotsPerInch": 250,
+            "extensionFactor": 0,
+            "blurSensitivityLevel": "low",
+            "imageWithBlurRejected": false,
+            "glareSensitivityLevel": "low",
+            "imageWithGlareRejected": false,
+            "tiltSensitivityLevel": "low",
+            "imageWithPoorLightingRejected": false,
+            "imageWithHandOcclusionRejected": false,
+            "inputImageSelectionStrategy": "single-image"
+          },
+          "barcodeModule": null,
+          "mrzModule": {
+            "presenceMandatory": true
+          },
+          "vizModule": null,
+          "maxAllowedMismatchesPerField": 0
+        }
+      }
+    },
+    {
+      "useCase": {
+        "scenario": "barcode-only",
+        "quality": "balanced",
+        "captureEnvironment": "hand-held"
+      },
+      "settings": {
+        "inputImageSource": "video",
+        "scanningMode": "single",
+        "scanningSettings": {
+          "documentCaptureModule": {
+            "cropType": "not-cropped",
+            "unsupportedDocumentsAllowed": false,
+            "secondSideWithNoExtractableDataSkipped": true,
+            "passportDataPageScanOnly": true,
+            "faceImageExtractionEnabled": false,
+            "faceImagePresenceMandatory": false,
+            "signatureImageExtractionEnabled": false,
+            "signatureImagePresenceMandatory": false,
+            "inputImageReturnEnabled": false,
+            "documentImageReturnEnabled": false,
+            "dotsPerInch": 250,
+            "extensionFactor": 0,
+            "blurSensitivityLevel": "mid",
+            "glareSensitivityLevel": "mid",
+            "tiltSensitivityLevel": "mid",
+            "imageWithPoorLightingRejected": true,
+            "inputImageSelectionStrategy": "balanced"
+          },
+          "barcodeModule": {
+            "presenceMandatory": true,
+            "barcodeImageReturnEnabled": false,
+            "pdf417ScanningEnabled": true,
+            "qrScanningEnabled": true,
+            "upceScanningEnabled": false,
+            "upcaScanningEnabled": false,
+            "code128ScanningEnabled": false,
+            "code39ScanningEnabled": false,
+            "ean8ScanningEnabled": false,
+            "ean13ScanningEnabled": false,
+            "itfScanningEnabled": false,
+            "dataMatrixScanningEnabled": false,
+            "aztecScanningEnabled": false
+          },
+          "mrzModule": null,
+          "vizModule": null,
+          "maxAllowedMismatchesPerField": 0
+        }
+      }
+    },
+    {
+      "useCase": {
+        "scenario": "barcode-only",
+        "quality": "balanced",
+        "captureEnvironment": "stationary"
+      },
+      "settings": {
+        "inputImageSource": "video",
+        "scanningMode": "single",
+        "scanningSettings": {
+          "documentCaptureModule": {
+            "cropType": "not-cropped",
+            "unsupportedDocumentsAllowed": false,
+            "secondSideWithNoExtractableDataSkipped": true,
+            "passportDataPageScanOnly": true,
+            "faceImageExtractionEnabled": false,
+            "faceImagePresenceMandatory": false,
+            "signatureImageExtractionEnabled": false,
+            "signatureImagePresenceMandatory": false,
+            "inputImageReturnEnabled": false,
+            "documentImageReturnEnabled": false,
+            "inputImageMargin": 0,
+            "dotsPerInch": 250,
+            "extensionFactor": 0,
+            "blurSensitivityLevel": "mid",
+            "glareSensitivityLevel": "mid",
+            "tiltSensitivityLevel": "mid",
+            "imageWithPoorLightingRejected": true,
+            "inputImageSelectionStrategy": "balanced"
+          },
+          "barcodeModule": {
+            "presenceMandatory": true,
+            "barcodeImageReturnEnabled": false,
+            "pdf417ScanningEnabled": true,
+            "qrScanningEnabled": true,
+            "upceScanningEnabled": false,
+            "upcaScanningEnabled": false,
+            "code128ScanningEnabled": false,
+            "code39ScanningEnabled": false,
+            "ean8ScanningEnabled": false,
+            "ean13ScanningEnabled": false,
+            "itfScanningEnabled": false,
+            "dataMatrixScanningEnabled": false,
+            "aztecScanningEnabled": false
+          },
+          "mrzModule": null,
+          "vizModule": null,
+          "maxAllowedMismatchesPerField": 0
+        }
+      }
+    },
+    {
+      "useCase": {
+        "scenario": "barcode-only",
+        "quality": "high-speed",
+        "captureEnvironment": "hand-held"
+      },
+      "settings": {
+        "inputImageSource": "video",
+        "scanningMode": "single",
+        "scanningSettings": {
+          "documentCaptureModule": {
+            "cropType": "not-cropped",
+            "unsupportedDocumentsAllowed": false,
+            "secondSideWithNoExtractableDataSkipped": true,
+            "passportDataPageScanOnly": true,
+            "faceImageExtractionEnabled": false,
+            "faceImagePresenceMandatory": false,
+            "signatureImageExtractionEnabled": false,
+            "signatureImagePresenceMandatory": false,
+            "inputImageReturnEnabled": false,
+            "documentImageReturnEnabled": false,
+            "dotsPerInch": 250,
+            "extensionFactor": 0,
+            "blurSensitivityLevel": "low",
+            "glareSensitivityLevel": "low",
+            "tiltSensitivityLevel": "low",
+            "imageWithPoorLightingRejected": true,
+            "inputImageSelectionStrategy": "optimize-for-speed"
+          },
+          "barcodeModule": {
+            "presenceMandatory": true,
+            "barcodeImageReturnEnabled": false,
+            "pdf417ScanningEnabled": true,
+            "qrScanningEnabled": true,
+            "upceScanningEnabled": false,
+            "upcaScanningEnabled": false,
+            "code128ScanningEnabled": false,
+            "code39ScanningEnabled": false,
+            "ean8ScanningEnabled": false,
+            "ean13ScanningEnabled": false,
+            "itfScanningEnabled": false,
+            "dataMatrixScanningEnabled": false,
+            "aztecScanningEnabled": false
+          },
+          "mrzModule": null,
+          "vizModule": null,
+          "maxAllowedMismatchesPerField": 0
+        }
+      }
+    },
+    {
+      "useCase": {
+        "scenario": "barcode-only",
+        "quality": "high-speed",
+        "captureEnvironment": "stationary"
+      },
+      "settings": {
+        "inputImageSource": "video",
+        "scanningMode": "single",
+        "scanningSettings": {
+          "documentCaptureModule": {
+            "cropType": "not-cropped",
+            "unsupportedDocumentsAllowed": false,
+            "secondSideWithNoExtractableDataSkipped": true,
+            "passportDataPageScanOnly": true,
+            "faceImageExtractionEnabled": false,
+            "faceImagePresenceMandatory": false,
+            "signatureImageExtractionEnabled": false,
+            "signatureImagePresenceMandatory": false,
+            "inputImageReturnEnabled": false,
+            "documentImageReturnEnabled": false,
+            "inputImageMargin": 0,
+            "dotsPerInch": 250,
+            "extensionFactor": 0,
+            "blurSensitivityLevel": "low",
+            "glareSensitivityLevel": "low",
+            "tiltSensitivityLevel": "low",
+            "imageWithPoorLightingRejected": true,
+            "inputImageSelectionStrategy": "optimize-for-speed"
+          },
+          "barcodeModule": {
+            "presenceMandatory": true,
+            "barcodeImageReturnEnabled": false,
+            "pdf417ScanningEnabled": true,
+            "qrScanningEnabled": true,
+            "upceScanningEnabled": false,
+            "upcaScanningEnabled": false,
+            "code128ScanningEnabled": false,
+            "code39ScanningEnabled": false,
+            "ean8ScanningEnabled": false,
+            "ean13ScanningEnabled": false,
+            "itfScanningEnabled": false,
+            "dataMatrixScanningEnabled": false,
+            "aztecScanningEnabled": false
+          },
+          "mrzModule": null,
+          "vizModule": null,
+          "maxAllowedMismatchesPerField": 0
+        }
+      }
+    },
+    {
+      "useCase": {
+        "scenario": "barcode-only",
+        "quality": "high-accuracy",
+        "captureEnvironment": "hand-held"
+      },
+      "settings": {
+        "inputImageSource": "video",
+        "scanningMode": "single",
+        "scanningSettings": {
+          "documentCaptureModule": {
+            "cropType": "not-cropped",
+            "unsupportedDocumentsAllowed": false,
+            "secondSideWithNoExtractableDataSkipped": true,
+            "passportDataPageScanOnly": true,
+            "faceImageExtractionEnabled": true,
+            "faceImagePresenceMandatory": true,
+            "signatureImageExtractionEnabled": false,
+            "signatureImagePresenceMandatory": false,
+            "inputImageReturnEnabled": false,
+            "documentImageReturnEnabled": false,
+            "dotsPerInch": 400,
+            "extensionFactor": 0,
+            "blurSensitivityLevel": "high",
+            "glareSensitivityLevel": "high",
+            "tiltSensitivityLevel": "high",
+            "imageWithPoorLightingRejected": true,
+            "inputImageSelectionStrategy": "optimize-for-quality"
+          },
+          "barcodeModule": {
+            "presenceMandatory": true,
+            "barcodeImageReturnEnabled": false,
+            "pdf417ScanningEnabled": true,
+            "qrScanningEnabled": true,
+            "upceScanningEnabled": false,
+            "upcaScanningEnabled": false,
+            "code128ScanningEnabled": false,
+            "code39ScanningEnabled": false,
+            "ean8ScanningEnabled": false,
+            "ean13ScanningEnabled": false,
+            "itfScanningEnabled": false,
+            "dataMatrixScanningEnabled": false,
+            "aztecScanningEnabled": false
+          },
+          "mrzModule": null,
+          "vizModule": null,
+          "maxAllowedMismatchesPerField": 0
+        }
+      }
+    },
+    {
+      "useCase": {
+        "scenario": "barcode-only",
+        "quality": "high-accuracy",
+        "captureEnvironment": "stationary"
+      },
+      "settings": {
+        "inputImageSource": "video",
+        "scanningMode": "single",
+        "scanningSettings": {
+          "documentCaptureModule": {
+            "cropType": "not-cropped",
+            "unsupportedDocumentsAllowed": false,
+            "secondSideWithNoExtractableDataSkipped": true,
+            "passportDataPageScanOnly": true,
+            "faceImageExtractionEnabled": true,
+            "faceImagePresenceMandatory": true,
+            "signatureImageExtractionEnabled": false,
+            "signatureImagePresenceMandatory": false,
+            "inputImageReturnEnabled": false,
+            "documentImageReturnEnabled": false,
+            "inputImageMargin": 0,
+            "dotsPerInch": 400,
+            "extensionFactor": 0,
+            "blurSensitivityLevel": "high",
+            "glareSensitivityLevel": "high",
+            "tiltSensitivityLevel": "high",
+            "imageWithPoorLightingRejected": true,
+            "inputImageSelectionStrategy": "optimize-for-quality"
+          },
+          "barcodeModule": {
+            "presenceMandatory": true,
+            "barcodeImageReturnEnabled": false,
+            "pdf417ScanningEnabled": true,
+            "qrScanningEnabled": true,
+            "upceScanningEnabled": false,
+            "upcaScanningEnabled": false,
+            "code128ScanningEnabled": false,
+            "code39ScanningEnabled": false,
+            "ean8ScanningEnabled": false,
+            "ean13ScanningEnabled": false,
+            "itfScanningEnabled": false,
+            "dataMatrixScanningEnabled": false,
+            "aztecScanningEnabled": false
+          },
+          "mrzModule": null,
+          "vizModule": null,
+          "maxAllowedMismatchesPerField": 0
+        }
+      }
+    },
+    {
+      "useCase": {
+        "scenario": "barcode-only",
+        "quality": "permissive",
+        "captureEnvironment": "hand-held"
+      },
+      "settings": {
+        "inputImageSource": "video",
+        "scanningMode": "single",
+        "scanningSettings": {
+          "documentCaptureModule": {
+            "cropType": "not-cropped",
+            "unsupportedDocumentsAllowed": false,
+            "secondSideWithNoExtractableDataSkipped": true,
+            "passportDataPageScanOnly": true,
+            "faceImageExtractionEnabled": false,
+            "faceImagePresenceMandatory": false,
+            "signatureImageExtractionEnabled": false,
+            "signatureImagePresenceMandatory": false,
+            "inputImageReturnEnabled": false,
+            "documentImageReturnEnabled": false,
+            "dotsPerInch": 250,
+            "extensionFactor": 0,
+            "blurSensitivityLevel": "low",
+            "imageWithBlurRejected": false,
+            "glareSensitivityLevel": "low",
+            "imageWithGlareRejected": false,
+            "tiltSensitivityLevel": "low",
+            "imageWithPoorLightingRejected": false,
+            "imageWithHandOcclusionRejected": false,
+            "inputImageSelectionStrategy": "single-image"
+          },
+          "barcodeModule": {
+            "presenceMandatory": true,
+            "barcodeImageReturnEnabled": false,
+            "pdf417ScanningEnabled": true,
+            "qrScanningEnabled": true,
+            "upceScanningEnabled": false,
+            "upcaScanningEnabled": false,
+            "code128ScanningEnabled": false,
+            "code39ScanningEnabled": false,
+            "ean8ScanningEnabled": false,
+            "ean13ScanningEnabled": false,
+            "itfScanningEnabled": false,
+            "dataMatrixScanningEnabled": false,
+            "aztecScanningEnabled": false
+          },
+          "mrzModule": null,
+          "vizModule": null,
+          "maxAllowedMismatchesPerField": 0
+        }
+      }
+    },
+    {
+      "useCase": {
+        "scenario": "barcode-only",
+        "quality": "permissive",
+        "captureEnvironment": "stationary"
+      },
+      "settings": {
+        "inputImageSource": "video",
+        "scanningMode": "single",
+        "scanningSettings": {
+          "documentCaptureModule": {
+            "cropType": "not-cropped",
+            "unsupportedDocumentsAllowed": false,
+            "secondSideWithNoExtractableDataSkipped": true,
+            "passportDataPageScanOnly": true,
+            "faceImageExtractionEnabled": false,
+            "faceImagePresenceMandatory": false,
+            "signatureImageExtractionEnabled": false,
+            "signatureImagePresenceMandatory": false,
+            "inputImageReturnEnabled": false,
+            "documentImageReturnEnabled": false,
+            "inputImageMargin": 0,
+            "dotsPerInch": 250,
+            "extensionFactor": 0,
+            "blurSensitivityLevel": "low",
+            "imageWithBlurRejected": false,
+            "glareSensitivityLevel": "low",
+            "imageWithGlareRejected": false,
+            "tiltSensitivityLevel": "low",
+            "imageWithPoorLightingRejected": false,
+            "imageWithHandOcclusionRejected": false,
+            "inputImageSelectionStrategy": "single-image"
+          },
+          "barcodeModule": {
+            "presenceMandatory": true,
+            "barcodeImageReturnEnabled": false,
+            "pdf417ScanningEnabled": true,
+            "qrScanningEnabled": true,
+            "upceScanningEnabled": false,
+            "upcaScanningEnabled": false,
+            "code128ScanningEnabled": false,
+            "code39ScanningEnabled": false,
+            "ean8ScanningEnabled": false,
+            "ean13ScanningEnabled": false,
+            "itfScanningEnabled": false,
+            "dataMatrixScanningEnabled": false,
+            "aztecScanningEnabled": false
+          },
+          "mrzModule": null,
+          "vizModule": null,
+          "maxAllowedMismatchesPerField": 0
+        }
+      }
+    }
+  ],
+  "photo": [
+    {
+      "settings": {
+        "inputImageSource": "photo",
+        "scanningMode": "automatic",
+        "scanningSettings": {
+          "documentCaptureModule": {
+            "cropType": "not-cropped",
+            "unsupportedDocumentsAllowed": false,
+            "secondSideWithNoExtractableDataSkipped": true,
+            "passportDataPageScanOnly": true,
+            "faceImageExtractionEnabled": false,
+            "faceImagePresenceMandatory": false,
+            "signatureImageExtractionEnabled": false,
+            "signatureImagePresenceMandatory": false,
+            "inputImageReturnEnabled": false,
+            "documentImageReturnEnabled": false,
+            "dotsPerInch": 250,
+            "extensionFactor": 0,
+            "blurSensitivityLevel": "mid",
+            "glareSensitivityLevel": "mid",
+            "tiltSensitivityLevel": "mid",
+            "imageWithPoorLightingRejected": true,
+            "inputImageSelectionStrategy": "balanced"
+          },
+          "barcodeModule": {
+            "presenceMandatory": false,
+            "barcodeImageReturnEnabled": false,
+            "pdf417ScanningEnabled": true,
+            "qrScanningEnabled": true,
+            "upceScanningEnabled": false,
+            "upcaScanningEnabled": false,
+            "code128ScanningEnabled": false,
+            "code39ScanningEnabled": false,
+            "ean8ScanningEnabled": false,
+            "ean13ScanningEnabled": false,
+            "itfScanningEnabled": false,
+            "dataMatrixScanningEnabled": false,
+            "aztecScanningEnabled": false
+          },
+          "mrzModule": {
+            "presenceMandatory": false
+          },
+          "vizModule": {
+            "presenceMandatory": false,
+            "characterValidationEnabled": true
+          },
+          "maxAllowedMismatchesPerField": 0
+        }
+      }
+    },
+    {
+      "useCase": {},
+      "settings": {
+        "inputImageSource": "photo",
+        "scanningMode": "automatic",
+        "scanningSettings": {
+          "documentCaptureModule": {
+            "cropType": "not-cropped",
+            "unsupportedDocumentsAllowed": false,
+            "secondSideWithNoExtractableDataSkipped": true,
+            "passportDataPageScanOnly": true,
+            "faceImageExtractionEnabled": false,
+            "faceImagePresenceMandatory": false,
+            "signatureImageExtractionEnabled": false,
+            "signatureImagePresenceMandatory": false,
+            "inputImageReturnEnabled": false,
+            "documentImageReturnEnabled": false,
+            "dotsPerInch": 250,
+            "extensionFactor": 0,
+            "blurSensitivityLevel": "mid",
+            "glareSensitivityLevel": "mid",
+            "tiltSensitivityLevel": "mid",
+            "imageWithPoorLightingRejected": true,
+            "inputImageSelectionStrategy": "balanced"
+          },
+          "barcodeModule": {
+            "presenceMandatory": false,
+            "barcodeImageReturnEnabled": false,
+            "pdf417ScanningEnabled": true,
+            "qrScanningEnabled": true,
+            "upceScanningEnabled": false,
+            "upcaScanningEnabled": false,
+            "code128ScanningEnabled": false,
+            "code39ScanningEnabled": false,
+            "ean8ScanningEnabled": false,
+            "ean13ScanningEnabled": false,
+            "itfScanningEnabled": false,
+            "dataMatrixScanningEnabled": false,
+            "aztecScanningEnabled": false
+          },
+          "mrzModule": {
+            "presenceMandatory": false
+          },
+          "vizModule": {
+            "presenceMandatory": false,
+            "characterValidationEnabled": true
+          },
+          "maxAllowedMismatchesPerField": 0
+        }
+      }
+    },
+    {
+      "useCase": {
+        "scenario": "general",
+        "quality": "balanced"
+      },
+      "settings": {
+        "inputImageSource": "photo",
+        "scanningMode": "automatic",
+        "scanningSettings": {
+          "documentCaptureModule": {
+            "cropType": "not-cropped",
+            "unsupportedDocumentsAllowed": false,
+            "secondSideWithNoExtractableDataSkipped": true,
+            "passportDataPageScanOnly": true,
+            "faceImageExtractionEnabled": false,
+            "faceImagePresenceMandatory": false,
+            "signatureImageExtractionEnabled": false,
+            "signatureImagePresenceMandatory": false,
+            "inputImageReturnEnabled": false,
+            "documentImageReturnEnabled": false,
+            "dotsPerInch": 250,
+            "extensionFactor": 0,
+            "blurSensitivityLevel": "mid",
+            "glareSensitivityLevel": "mid",
+            "tiltSensitivityLevel": "mid",
+            "imageWithPoorLightingRejected": true,
+            "inputImageSelectionStrategy": "balanced"
+          },
+          "barcodeModule": {
+            "presenceMandatory": false,
+            "barcodeImageReturnEnabled": false,
+            "pdf417ScanningEnabled": true,
+            "qrScanningEnabled": true,
+            "upceScanningEnabled": false,
+            "upcaScanningEnabled": false,
+            "code128ScanningEnabled": false,
+            "code39ScanningEnabled": false,
+            "ean8ScanningEnabled": false,
+            "ean13ScanningEnabled": false,
+            "itfScanningEnabled": false,
+            "dataMatrixScanningEnabled": false,
+            "aztecScanningEnabled": false
+          },
+          "mrzModule": {
+            "presenceMandatory": false
+          },
+          "vizModule": {
+            "presenceMandatory": false,
+            "characterValidationEnabled": true
+          },
+          "maxAllowedMismatchesPerField": 0
+        }
+      }
+    },
+    {
+      "useCase": {
+        "scenario": "general",
+        "quality": "high-accuracy"
+      },
+      "settings": {
+        "inputImageSource": "photo",
+        "scanningMode": "automatic",
+        "scanningSettings": {
+          "documentCaptureModule": {
+            "cropType": "not-cropped",
+            "unsupportedDocumentsAllowed": false,
+            "secondSideWithNoExtractableDataSkipped": true,
+            "passportDataPageScanOnly": true,
+            "faceImageExtractionEnabled": true,
+            "faceImagePresenceMandatory": true,
+            "signatureImageExtractionEnabled": false,
+            "signatureImagePresenceMandatory": false,
+            "inputImageReturnEnabled": false,
+            "documentImageReturnEnabled": false,
+            "dotsPerInch": 400,
+            "extensionFactor": 0,
+            "blurSensitivityLevel": "high",
+            "glareSensitivityLevel": "high",
+            "tiltSensitivityLevel": "high",
+            "imageWithPoorLightingRejected": true,
+            "inputImageSelectionStrategy": "balanced"
+          },
+          "barcodeModule": {
+            "presenceMandatory": false,
+            "barcodeImageReturnEnabled": false,
+            "pdf417ScanningEnabled": true,
+            "qrScanningEnabled": true,
+            "upceScanningEnabled": false,
+            "upcaScanningEnabled": false,
+            "code128ScanningEnabled": false,
+            "code39ScanningEnabled": false,
+            "ean8ScanningEnabled": false,
+            "ean13ScanningEnabled": false,
+            "itfScanningEnabled": false,
+            "dataMatrixScanningEnabled": false,
+            "aztecScanningEnabled": false
+          },
+          "mrzModule": {
+            "presenceMandatory": false
+          },
+          "vizModule": {
+            "presenceMandatory": false,
+            "characterValidationEnabled": true
+          },
+          "maxAllowedMismatchesPerField": 0
+        }
+      }
+    },
+    {
+      "useCase": {
+        "scenario": "general",
+        "quality": "permissive"
+      },
+      "settings": {
+        "inputImageSource": "photo",
+        "scanningMode": "automatic",
+        "scanningSettings": {
+          "documentCaptureModule": {
+            "cropType": "unknown",
+            "unsupportedDocumentsAllowed": false,
+            "secondSideWithNoExtractableDataSkipped": true,
+            "passportDataPageScanOnly": true,
+            "faceImageExtractionEnabled": false,
+            "faceImagePresenceMandatory": false,
+            "signatureImageExtractionEnabled": false,
+            "signatureImagePresenceMandatory": false,
+            "inputImageReturnEnabled": false,
+            "documentImageReturnEnabled": false,
+            "dotsPerInch": 250,
+            "extensionFactor": 0,
+            "blurSensitivityLevel": "low",
+            "imageWithBlurRejected": false,
+            "glareSensitivityLevel": "low",
+            "imageWithGlareRejected": false,
+            "tiltSensitivityLevel": "off",
+            "imageWithPoorLightingRejected": false,
+            "imageWithHandOcclusionRejected": false,
+            "inputImageSelectionStrategy": "balanced"
+          },
+          "barcodeModule": {
+            "presenceMandatory": false,
+            "barcodeImageReturnEnabled": false,
+            "pdf417ScanningEnabled": true,
+            "qrScanningEnabled": true,
+            "upceScanningEnabled": false,
+            "upcaScanningEnabled": false,
+            "code128ScanningEnabled": false,
+            "code39ScanningEnabled": false,
+            "ean8ScanningEnabled": false,
+            "ean13ScanningEnabled": false,
+            "itfScanningEnabled": false,
+            "dataMatrixScanningEnabled": false,
+            "aztecScanningEnabled": false
+          },
+          "mrzModule": {
+            "presenceMandatory": false
+          },
+          "vizModule": {
+            "presenceMandatory": false,
+            "characterValidationEnabled": false
+          },
+          "maxAllowedMismatchesPerField": 0
+        }
+      }
+    },
+    {
+      "useCase": {
+        "scenario": "mrz-mandatory",
+        "quality": "balanced"
+      },
+      "settings": {
+        "inputImageSource": "photo",
+        "scanningMode": "automatic",
+        "scanningSettings": {
+          "documentCaptureModule": {
+            "cropType": "not-cropped",
+            "unsupportedDocumentsAllowed": false,
+            "secondSideWithNoExtractableDataSkipped": true,
+            "passportDataPageScanOnly": true,
+            "faceImageExtractionEnabled": false,
+            "faceImagePresenceMandatory": false,
+            "signatureImageExtractionEnabled": false,
+            "signatureImagePresenceMandatory": false,
+            "inputImageReturnEnabled": false,
+            "documentImageReturnEnabled": false,
+            "dotsPerInch": 250,
+            "extensionFactor": 0,
+            "blurSensitivityLevel": "mid",
+            "glareSensitivityLevel": "mid",
+            "tiltSensitivityLevel": "mid",
+            "imageWithPoorLightingRejected": true,
+            "inputImageSelectionStrategy": "balanced"
+          },
+          "barcodeModule": {
+            "presenceMandatory": false,
+            "barcodeImageReturnEnabled": false,
+            "pdf417ScanningEnabled": true,
+            "qrScanningEnabled": true,
+            "upceScanningEnabled": false,
+            "upcaScanningEnabled": false,
+            "code128ScanningEnabled": false,
+            "code39ScanningEnabled": false,
+            "ean8ScanningEnabled": false,
+            "ean13ScanningEnabled": false,
+            "itfScanningEnabled": false,
+            "dataMatrixScanningEnabled": false,
+            "aztecScanningEnabled": false
+          },
+          "mrzModule": {
+            "presenceMandatory": true
+          },
+          "vizModule": {
+            "presenceMandatory": false,
+            "characterValidationEnabled": true
+          },
+          "maxAllowedMismatchesPerField": 0
+        }
+      }
+    },
+    {
+      "useCase": {
+        "scenario": "mrz-mandatory",
+        "quality": "high-accuracy"
+      },
+      "settings": {
+        "inputImageSource": "photo",
+        "scanningMode": "automatic",
+        "scanningSettings": {
+          "documentCaptureModule": {
+            "cropType": "not-cropped",
+            "unsupportedDocumentsAllowed": false,
+            "secondSideWithNoExtractableDataSkipped": true,
+            "passportDataPageScanOnly": true,
+            "faceImageExtractionEnabled": true,
+            "faceImagePresenceMandatory": true,
+            "signatureImageExtractionEnabled": false,
+            "signatureImagePresenceMandatory": false,
+            "inputImageReturnEnabled": false,
+            "documentImageReturnEnabled": false,
+            "dotsPerInch": 400,
+            "extensionFactor": 0,
+            "blurSensitivityLevel": "high",
+            "glareSensitivityLevel": "high",
+            "tiltSensitivityLevel": "high",
+            "imageWithPoorLightingRejected": true,
+            "inputImageSelectionStrategy": "balanced"
+          },
+          "barcodeModule": {
+            "presenceMandatory": false,
+            "barcodeImageReturnEnabled": false,
+            "pdf417ScanningEnabled": true,
+            "qrScanningEnabled": true,
+            "upceScanningEnabled": false,
+            "upcaScanningEnabled": false,
+            "code128ScanningEnabled": false,
+            "code39ScanningEnabled": false,
+            "ean8ScanningEnabled": false,
+            "ean13ScanningEnabled": false,
+            "itfScanningEnabled": false,
+            "dataMatrixScanningEnabled": false,
+            "aztecScanningEnabled": false
+          },
+          "mrzModule": {
+            "presenceMandatory": true
+          },
+          "vizModule": {
+            "presenceMandatory": false,
+            "characterValidationEnabled": true
+          },
+          "maxAllowedMismatchesPerField": 0
+        }
+      }
+    },
+    {
+      "useCase": {
+        "scenario": "mrz-mandatory",
+        "quality": "permissive"
+      },
+      "settings": {
+        "inputImageSource": "photo",
+        "scanningMode": "automatic",
+        "scanningSettings": {
+          "documentCaptureModule": {
+            "cropType": "unknown",
+            "unsupportedDocumentsAllowed": false,
+            "secondSideWithNoExtractableDataSkipped": true,
+            "passportDataPageScanOnly": true,
+            "faceImageExtractionEnabled": false,
+            "faceImagePresenceMandatory": false,
+            "signatureImageExtractionEnabled": false,
+            "signatureImagePresenceMandatory": false,
+            "inputImageReturnEnabled": false,
+            "documentImageReturnEnabled": false,
+            "dotsPerInch": 250,
+            "extensionFactor": 0,
+            "blurSensitivityLevel": "low",
+            "imageWithBlurRejected": false,
+            "glareSensitivityLevel": "low",
+            "imageWithGlareRejected": false,
+            "tiltSensitivityLevel": "off",
+            "imageWithPoorLightingRejected": false,
+            "imageWithHandOcclusionRejected": false,
+            "inputImageSelectionStrategy": "balanced"
+          },
+          "barcodeModule": {
+            "presenceMandatory": false,
+            "barcodeImageReturnEnabled": false,
+            "pdf417ScanningEnabled": true,
+            "qrScanningEnabled": true,
+            "upceScanningEnabled": false,
+            "upcaScanningEnabled": false,
+            "code128ScanningEnabled": false,
+            "code39ScanningEnabled": false,
+            "ean8ScanningEnabled": false,
+            "ean13ScanningEnabled": false,
+            "itfScanningEnabled": false,
+            "dataMatrixScanningEnabled": false,
+            "aztecScanningEnabled": false
+          },
+          "mrzModule": {
+            "presenceMandatory": true
+          },
+          "vizModule": {
+            "presenceMandatory": false,
+            "characterValidationEnabled": false
+          },
+          "maxAllowedMismatchesPerField": 0
+        }
+      }
+    },
+    {
+      "useCase": {
+        "scenario": "mrz-only",
+        "quality": "balanced"
+      },
+      "settings": {
+        "inputImageSource": "photo",
+        "scanningMode": "single",
+        "scanningSettings": {
+          "documentCaptureModule": {
+            "cropType": "not-cropped",
+            "unsupportedDocumentsAllowed": false,
+            "secondSideWithNoExtractableDataSkipped": true,
+            "passportDataPageScanOnly": true,
+            "faceImageExtractionEnabled": false,
+            "faceImagePresenceMandatory": false,
+            "signatureImageExtractionEnabled": false,
+            "signatureImagePresenceMandatory": false,
+            "inputImageReturnEnabled": false,
+            "documentImageReturnEnabled": false,
+            "dotsPerInch": 250,
+            "extensionFactor": 0,
+            "blurSensitivityLevel": "mid",
+            "glareSensitivityLevel": "mid",
+            "tiltSensitivityLevel": "mid",
+            "imageWithPoorLightingRejected": true,
+            "inputImageSelectionStrategy": "balanced"
+          },
+          "barcodeModule": null,
+          "mrzModule": {
+            "presenceMandatory": true
+          },
+          "vizModule": null,
+          "maxAllowedMismatchesPerField": 0
+        }
+      }
+    },
+    {
+      "useCase": {
+        "scenario": "mrz-only",
+        "quality": "high-accuracy"
+      },
+      "settings": {
+        "inputImageSource": "photo",
+        "scanningMode": "single",
+        "scanningSettings": {
+          "documentCaptureModule": {
+            "cropType": "not-cropped",
+            "unsupportedDocumentsAllowed": false,
+            "secondSideWithNoExtractableDataSkipped": true,
+            "passportDataPageScanOnly": true,
+            "faceImageExtractionEnabled": true,
+            "faceImagePresenceMandatory": true,
+            "signatureImageExtractionEnabled": false,
+            "signatureImagePresenceMandatory": false,
+            "inputImageReturnEnabled": false,
+            "documentImageReturnEnabled": false,
+            "dotsPerInch": 400,
+            "extensionFactor": 0,
+            "blurSensitivityLevel": "high",
+            "glareSensitivityLevel": "high",
+            "tiltSensitivityLevel": "high",
+            "imageWithPoorLightingRejected": true,
+            "inputImageSelectionStrategy": "balanced"
+          },
+          "barcodeModule": null,
+          "mrzModule": {
+            "presenceMandatory": true
+          },
+          "vizModule": null,
+          "maxAllowedMismatchesPerField": 0
+        }
+      }
+    },
+    {
+      "useCase": {
+        "scenario": "mrz-only",
+        "quality": "permissive"
+      },
+      "settings": {
+        "inputImageSource": "photo",
+        "scanningMode": "single",
+        "scanningSettings": {
+          "documentCaptureModule": {
+            "cropType": "unknown",
+            "unsupportedDocumentsAllowed": false,
+            "secondSideWithNoExtractableDataSkipped": true,
+            "passportDataPageScanOnly": true,
+            "faceImageExtractionEnabled": false,
+            "faceImagePresenceMandatory": false,
+            "signatureImageExtractionEnabled": false,
+            "signatureImagePresenceMandatory": false,
+            "inputImageReturnEnabled": false,
+            "documentImageReturnEnabled": false,
+            "dotsPerInch": 250,
+            "extensionFactor": 0,
+            "blurSensitivityLevel": "low",
+            "imageWithBlurRejected": false,
+            "glareSensitivityLevel": "low",
+            "imageWithGlareRejected": false,
+            "tiltSensitivityLevel": "off",
+            "imageWithPoorLightingRejected": false,
+            "imageWithHandOcclusionRejected": false,
+            "inputImageSelectionStrategy": "balanced"
+          },
+          "barcodeModule": null,
+          "mrzModule": {
+            "presenceMandatory": true
+          },
+          "vizModule": null,
+          "maxAllowedMismatchesPerField": 0
+        }
+      }
+    },
+    {
+      "useCase": {
+        "scenario": "barcode-only",
+        "quality": "balanced"
+      },
+      "settings": {
+        "inputImageSource": "photo",
+        "scanningMode": "single",
+        "scanningSettings": {
+          "documentCaptureModule": {
+            "cropType": "not-cropped",
+            "unsupportedDocumentsAllowed": false,
+            "secondSideWithNoExtractableDataSkipped": true,
+            "passportDataPageScanOnly": true,
+            "faceImageExtractionEnabled": false,
+            "faceImagePresenceMandatory": false,
+            "signatureImageExtractionEnabled": false,
+            "signatureImagePresenceMandatory": false,
+            "inputImageReturnEnabled": false,
+            "documentImageReturnEnabled": false,
+            "dotsPerInch": 250,
+            "extensionFactor": 0,
+            "blurSensitivityLevel": "mid",
+            "glareSensitivityLevel": "mid",
+            "tiltSensitivityLevel": "mid",
+            "imageWithPoorLightingRejected": true,
+            "inputImageSelectionStrategy": "balanced"
+          },
+          "barcodeModule": {
+            "presenceMandatory": true,
+            "barcodeImageReturnEnabled": false,
+            "pdf417ScanningEnabled": true,
+            "qrScanningEnabled": true,
+            "upceScanningEnabled": false,
+            "upcaScanningEnabled": false,
+            "code128ScanningEnabled": false,
+            "code39ScanningEnabled": false,
+            "ean8ScanningEnabled": false,
+            "ean13ScanningEnabled": false,
+            "itfScanningEnabled": false,
+            "dataMatrixScanningEnabled": false,
+            "aztecScanningEnabled": false
+          },
+          "mrzModule": null,
+          "vizModule": null,
+          "maxAllowedMismatchesPerField": 0
+        }
+      }
+    },
+    {
+      "useCase": {
+        "scenario": "barcode-only",
+        "quality": "high-accuracy"
+      },
+      "settings": {
+        "inputImageSource": "photo",
+        "scanningMode": "single",
+        "scanningSettings": {
+          "documentCaptureModule": {
+            "cropType": "not-cropped",
+            "unsupportedDocumentsAllowed": false,
+            "secondSideWithNoExtractableDataSkipped": true,
+            "passportDataPageScanOnly": true,
+            "faceImageExtractionEnabled": true,
+            "faceImagePresenceMandatory": true,
+            "signatureImageExtractionEnabled": false,
+            "signatureImagePresenceMandatory": false,
+            "inputImageReturnEnabled": false,
+            "documentImageReturnEnabled": false,
+            "dotsPerInch": 400,
+            "extensionFactor": 0,
+            "blurSensitivityLevel": "high",
+            "glareSensitivityLevel": "high",
+            "tiltSensitivityLevel": "high",
+            "imageWithPoorLightingRejected": true,
+            "inputImageSelectionStrategy": "balanced"
+          },
+          "barcodeModule": {
+            "presenceMandatory": true,
+            "barcodeImageReturnEnabled": false,
+            "pdf417ScanningEnabled": true,
+            "qrScanningEnabled": true,
+            "upceScanningEnabled": false,
+            "upcaScanningEnabled": false,
+            "code128ScanningEnabled": false,
+            "code39ScanningEnabled": false,
+            "ean8ScanningEnabled": false,
+            "ean13ScanningEnabled": false,
+            "itfScanningEnabled": false,
+            "dataMatrixScanningEnabled": false,
+            "aztecScanningEnabled": false
+          },
+          "mrzModule": null,
+          "vizModule": null,
+          "maxAllowedMismatchesPerField": 0
+        }
+      }
+    },
+    {
+      "useCase": {
+        "scenario": "barcode-only",
+        "quality": "permissive"
+      },
+      "settings": {
+        "inputImageSource": "photo",
+        "scanningMode": "single",
+        "scanningSettings": {
+          "documentCaptureModule": {
+            "cropType": "unknown",
+            "unsupportedDocumentsAllowed": false,
+            "secondSideWithNoExtractableDataSkipped": true,
+            "passportDataPageScanOnly": true,
+            "faceImageExtractionEnabled": false,
+            "faceImagePresenceMandatory": false,
+            "signatureImageExtractionEnabled": false,
+            "signatureImagePresenceMandatory": false,
+            "inputImageReturnEnabled": false,
+            "documentImageReturnEnabled": false,
+            "dotsPerInch": 250,
+            "extensionFactor": 0,
+            "blurSensitivityLevel": "low",
+            "imageWithBlurRejected": false,
+            "glareSensitivityLevel": "low",
+            "imageWithGlareRejected": false,
+            "tiltSensitivityLevel": "off",
+            "imageWithPoorLightingRejected": false,
+            "imageWithHandOcclusionRejected": false,
+            "inputImageSelectionStrategy": "balanced"
+          },
+          "barcodeModule": {
+            "presenceMandatory": true,
+            "barcodeImageReturnEnabled": false,
+            "pdf417ScanningEnabled": true,
+            "qrScanningEnabled": true,
+            "upceScanningEnabled": false,
+            "upcaScanningEnabled": false,
+            "code128ScanningEnabled": false,
+            "code39ScanningEnabled": false,
+            "ean8ScanningEnabled": false,
+            "ean13ScanningEnabled": false,
+            "itfScanningEnabled": false,
+            "dataMatrixScanningEnabled": false,
+            "aztecScanningEnabled": false
+          },
+          "mrzModule": null,
+          "vizModule": null,
+          "maxAllowedMismatchesPerField": 0
+        }
+      }
+    }
+  ],
+  "standaloneBarcode": {
+    "inputImageSource": "video",
+    "scanningMode": "single",
+    "scanningSettings": {
+      "documentCaptureModule": null,
+      "barcodeModule": {
+        "presenceMandatory": true,
+        "barcodeImageReturnEnabled": false,
+        "pdf417ScanningEnabled": true,
+        "qrScanningEnabled": true,
+        "upceScanningEnabled": true,
+        "upcaScanningEnabled": true,
+        "code128ScanningEnabled": true,
+        "code39ScanningEnabled": true,
+        "ean8ScanningEnabled": true,
+        "ean13ScanningEnabled": true,
+        "itfScanningEnabled": true,
+        "dataMatrixScanningEnabled": true,
+        "aztecScanningEnabled": true
+      },
+      "mrzModule": null,
+      "vizModule": null,
+      "maxAllowedMismatchesPerField": 0
+    }
+  },
+  "verifyCapture": {
+    "inputImageSource": "video",
+    "scanningMode": "automatic",
+    "scanningSettings": {
+      "documentCaptureModule": {
+        "cropType": "not-cropped",
+        "unsupportedDocumentsAllowed": false,
+        "secondSideWithNoExtractableDataSkipped": true,
+        "passportDataPageScanOnly": true,
+        "faceImageExtractionEnabled": true,
+        "faceImagePresenceMandatory": false,
+        "signatureImageExtractionEnabled": false,
+        "signatureImagePresenceMandatory": false,
+        "inputImageReturnEnabled": true,
+        "documentImageReturnEnabled": false,
+        "dotsPerInch": 250,
+        "extensionFactor": 0,
+        "blurSensitivityLevel": "mid",
+        "glareSensitivityLevel": "mid",
+        "tiltSensitivityLevel": "mid",
+        "imageWithPoorLightingRejected": true,
+        "inputImageSelectionStrategy": "balanced"
+      },
+      "barcodeModule": {
+        "presenceMandatory": false,
+        "barcodeImageReturnEnabled": true,
+        "pdf417ScanningEnabled": true,
+        "qrScanningEnabled": true,
+        "upceScanningEnabled": false,
+        "upcaScanningEnabled": false,
+        "code128ScanningEnabled": false,
+        "code39ScanningEnabled": false,
+        "ean8ScanningEnabled": false,
+        "ean13ScanningEnabled": false,
+        "itfScanningEnabled": false,
+        "dataMatrixScanningEnabled": false,
+        "aztecScanningEnabled": false
+      },
+      "mrzModule": {
+        "presenceMandatory": false
+      },
+      "vizModule": {
+        "presenceMandatory": false,
+        "characterValidationEnabled": true,
+        "resultAggregationEnabled": false
+      },
+      "maxAllowedMismatchesPerField": 0
+    }
+  }
+}

@@ -16,6 +16,9 @@ export type CameraPermission = "prompt" | "granted" | "denied" | "blocked" | und
 /** Default camera name fragments to exclude. */
 export const defaultExcludedCameraPatterns = ["desk view"] as const;
 
+/** Default camera name fragments to avoid when a camera is selected automatically. */
+export const defaultDemotedCameraPatterns = ["virtual"] as const;
+
 /** The camera manager store. */
 export type CameraManagerStore = {
   /** The video element that will display the camera stream. */
@@ -41,6 +44,12 @@ export type CameraManagerStore = {
 
   /** Case-insensitive name fragments to exclude from available cameras. */
   excludedCameraNamePatterns: readonly string[];
+
+  /**
+   * Case-insensitive name fragments of cameras that are never selected automatically when another camera is available.
+   * Users can still select these cameras manually.
+   */
+  demotedCameraNamePatterns: readonly string[];
 
   /** The currently selected camera. */
   selectedCamera?: Camera;
@@ -70,6 +79,7 @@ const initialState: CameraManagerStore = {
   cameras: [],
   facingFilter: undefined,
   excludedCameraNamePatterns: defaultExcludedCameraPatterns,
+  demotedCameraNamePatterns: defaultDemotedCameraPatterns,
   videoElement: undefined,
   videoResolution: undefined,
   playbackState: "idle",

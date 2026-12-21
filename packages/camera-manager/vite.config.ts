@@ -11,8 +11,10 @@ import externalize from "vite-plugin-externalize-dependencies";
 import solidPlugin from "vite-plugin-solid";
 import solidSvg from "vite-plugin-solid-svg";
 
-// we need to externalize these deps because they share state between packages!
-const externals = [/^solid-js/, /^@ark-ui/, "@solid-primitives/keyed", /^zustand/, "solid-zustand"];
+// Solid and its UI libraries are optional peers: they hold state that must be shared with the UX Manager UI.
+// `zustand` is a regular dependency and stays external so it dedupes. `solid-zustand` is stateless and tiny, so it is
+// bundled; its `zustand` peer would otherwise force the app's `zustand` version.
+const externals = [/^solid-js/, /^@ark-ui/, "@solid-primitives/keyed", /^zustand(?:\/|$)/];
 
 const uiEntry = fileURLToPath(new URL("./src/ui.ts", import.meta.url));
 

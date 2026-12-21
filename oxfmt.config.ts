@@ -20,7 +20,7 @@ export default defineConfig({
   sortImports: true,
   overrides: [
     {
-      files: ["apps/examples/*-headless/index.html"],
+      files: ["apps/examples/*/*-headless/index.html"],
       options: { htmlWhitespaceSensitivity: "ignore" },
     },
   ],

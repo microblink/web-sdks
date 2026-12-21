@@ -5,8 +5,8 @@ This report lists all open source dependencies used in the BlinkID Verify SDK pa
 ## Summary
 
 This report includes:
-- **NPM Dependencies**: Production dependencies from all packages in the monorepo (124 packages)
-- **C++ Dependencies**: Native dependencies for WebAssembly builds (26 unique packages)
+- **NPM Dependencies**: Production dependencies from all packages in the monorepo (123 packages)
+- **C++ Dependencies**: Native dependencies for WebAssembly builds (24 unique packages)
 
 ## NPM Dependencies
 
@@ -116,8 +116,8 @@ This report includes:
 | common-tags | 1.8.2 | MIT | Declan de Wet | [Link](https://github.com/zspecza/common-tags) |
 | csstype | 3.2.3 | MIT | Fredrik Nicol | [Link](https://github.com/frenic/csstype#readme) |
 | hey-listen | 1.0.8 | MIT | Matt Perry | [Link](https://github.com/Popmotion/hey-listen#readme) |
-| is-what | 5.0.2 | MIT | Luca Ban - Mesqueeb | [Link](https://github.com/mesqueeb/is-what#readme) |
-| merge-anything | 6.0.3 | MIT | Luca Ban - Mesqueeb | [Link](https://github.com/mesqueeb/merge-anything#readme) |
+| is-what | 5.5.0 | MIT | Luca Ban - Mesqueeb | [Link](https://github.com/mesqueeb/is-what#readme) |
+| merge-anything | 6.0.6 | MIT | Luca Ban - Mesqueeb | [Link](https://github.com/mesqueeb/merge-anything#readme) |
 | nanoid | 5.1.16 | MIT | Andrey Sitnik | [Link](https://github.com/ai/nanoid#readme) |
 | perfect-debounce | 2.1.0 | MIT | N/A | [Link](https://github.com/unjs/perfect-debounce#readme) |
 | perfect-freehand | 1.2.3 | MIT | Steve Ruiz | [Link](https://github.com/steveruizok/perfect-freehand#readme) |
@@ -125,13 +125,12 @@ This report includes:
 | proxy-memoize | 3.0.1 | MIT | Daishi Kato | [Link](https://github.com/dai-shi/proxy-memoize#readme) |
 | rad-event-listener | 0.2.4 | MIT | N/A | [Link](https://github.com/JLarky/rad-event-listener#readme) |
 | rvfc-polyfill | 1.0.7 | GPL-3.0 | ThaUnknown | [Link](https://github.com/ThaUnknown/rvfc-polyfill#readme) |
-| seroval | 1.5.6 | MIT | Alexis Munsayac | [Link](https://github.com/lxsmnsyc/seroval/tree/main/packages/seroval) |
+| seroval | 1.6.11 | MIT | Alexis Munsayac | [Link](https://github.com/lxsmnsyc/seroval/tree/main/packages/seroval) |
 | seroval-plugins | 1.5.6 | MIT | Alexis Munsayac | [Link](https://github.com/lxsmnsyc/seroval/tree/main/packages/plugins) |
-| solid-js | 1.9.14 | MIT | Ryan Carniato | [Link](https://solidjs.com) |
+| solid-js | 1.9.15 | MIT | Ryan Carniato | [Link](https://solidjs.com) |
 | solid-motionone | 1.0.4 | MIT | Damian Tarnawski | N/A |
-| solid-zustand | 2.0.0 | MIT | N/A | [Link](https://github.com/wobsoriano/solid-zustand#readme) |
 | ts-pattern | 5.6.2 | MIT | Gabriel Vergnaud | [Link](https://github.com/gvergnaud/ts-pattern#readme) |
-| tslib | 2.6.2 | 0BSD | Microsoft Corp. | [Link](https://www.typescriptlang.org/) |
+| tslib | 2.8.1 | 0BSD | Microsoft Corp. | [Link](https://www.typescriptlang.org/) |
 | type-fest | 4.35.0 | (MIT OR CC0-1.0) | Sindre Sorhus | [Link](https://github.com/sindresorhus/type-fest#readme) |
 | uqr | 0.1.3 | MIT | Anthony Fu | [Link](https://github.com/unjs/uqr#readme) |
 | wasm-feature-detect | 1.9.0 | Apache-2.0 | Surma | [Link](https://github.com/GoogleChromeLabs/wasm-feature-detect#readme) |
@@ -141,29 +140,27 @@ This report includes:
 
 | Package | License | URL | Description |
 |---------|---------|-----|-------------|
+| adv-obfuscator | BSD-3-Clause-Clear | [Link](https://github.com/microblink/ADVObfuscator) | N/A |
 | concurrentqueue/1.0.4.mb.1 | BSD-2-Clause,BSL-1.0 | N/A | N/A |
-| ConfigEx/27.0.1 | MIT | [Link](https://github.com/microblink/config_ex) | N/A |
-| core-identity++http_archive+adv-obfuscator | BSD-3-Clause-Clear | [Link](https://github.com/microblink/ADVObfuscator) | N/A |
-| core-identity++http_archive+kiwaku | BSL-1.0 | [Link](https://github.com/microblink/kiwaku) | N/A |
-| core-identity++http_archive+micro-ecc | BSD-2-Clause | [Link](https://github.com/microblink/micro-ecc) | N/A |
-| core-identity++http_archive+qoixx | MIT | [Link](https://github.com/wx257osn2/qoixx) | N/A |
-| core-identity++http_archive+utfcpp | BSL-1.0 | [Link](https://github.com/nemtrif/utfcpp) | N/A |
-| core-identity++http_archive+zxing | Apache-2.0 | [Link](https://github.com/microblink/zxing) | N/A |
-| core-identity++http_archive+zxing-cpp | Apache-2.0 | [Link](https://github.com/microblink/zxing-cpp) | N/A |
+| ConfigEx/29.1.0 | MIT | [Link](https://github.com/microblink/config_ex) | N/A |
 | cpuinfo/0.0.0-20260312-7607ca5.mb.1 | BSD-2-Clause | N/A | N/A |
-| eigen/5.0.1.bcr.2 | MPL-2.0 | N/A | N/A |
-| Err/27.0.1 | BSL-1.0 | [Link](https://github.com/microblink/err) | N/A |
-| Functionoid/27.0.1 | BSL-1.0 | [Link](https://github.com/microblink/functionoid) | N/A |
-| Hash/27.0.1 | Zlib | [Link](https://github.com/stbrumme/hash-library) | N/A |
+| eigen/5.0.1.bcr.5 | MPL-2.0 | N/A | N/A |
+| Err/29.1.0 | BSL-1.0 | [Link](https://github.com/microblink/err) | N/A |
+| Functionoid/29.1.0 | BSL-1.0 | [Link](https://github.com/microblink/functionoid) | N/A |
+| Hash/29.1.0 | Zlib | [Link](https://github.com/stbrumme/hash-library) | N/A |
+| kiwaku | BSL-1.0 | [Link](https://github.com/microblink/kiwaku) | N/A |
 | libbacktrace/1.0.0-20250926-7939218.mb.1 | BSD-3-Clause | N/A | N/A |
 | libdeflate/1.25 | MIT | N/A | N/A |
-| libjpeg_turbo/3.1.3.bcr.6 | BSD-3-Clause-Modification,IJG,Zlib | N/A | N/A |
-| libpng/1.6.58.bcr.1 | libpng-2.0 | N/A | N/A |
-| MMap/27.0.1 | BSL-1.0 | [Link](https://github.com/microblink/mmap) | N/A |
+| micro-ecc | BSD-2-Clause | [Link](https://github.com/microblink/micro-ecc) | N/A |
+| MMap/29.1.0 | BSL-1.0 | [Link](https://github.com/microblink/mmap) | N/A |
+| nanopb/29.1.0 | Zlib | [Link](https://github.com/nanopb/nanopb) | N/A |
 | opencv/5.0.0.mb.4 | Apache-2.0 | N/A | N/A |
-| pimpl/27.0.1 | BSD-2-Clause | [Link](https://github.com/microblink/pimpl) | N/A |
+| pimpl/29.1.0 | BSD-2-Clause | [Link](https://github.com/microblink/pimpl) | N/A |
 | pthreadpool/0.0.0-20250926-560c60d.mb.1 | BSD-2-Clause | N/A | N/A |
+| qoixx | MIT | [Link](https://github.com/wx257osn2/qoixx) | N/A |
 | rapidjson/1.1.0.mb.20250205 | MIT | N/A | N/A |
-| sweater/27.0.1 | MIT | [Link](https://github.com/microblink/sweater) | N/A |
+| sweater/29.1.0 | MIT | [Link](https://github.com/microblink/sweater) | N/A |
+| utfcpp | BSL-1.0 | [Link](https://github.com/nemtrif/utfcpp) | N/A |
 | xnnpack/20230525.6.0 | BSD-3-Clause | [Link](https://github.com/microblink/XNNPACK) | N/A |
-| zlib/1.3.2.mb.2 | Zlib | N/A | N/A |
+| zxing | Apache-2.0 | [Link](https://github.com/microblink/zxing) | N/A |
+| zxing-cpp | Apache-2.0 | [Link](https://github.com/microblink/zxing-cpp) | N/A |

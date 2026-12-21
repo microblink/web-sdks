@@ -1,7 +1,0 @@
-{
-  "extends": "../../typedoc.base.json",
-  "entryPoints": ["./src/index.ts", "./src/core.ts", "./src/ui.ts"],
-  "out": "docs",
-  "tsconfig": "./tsconfig.json",
-  "gitRemote": "https://github.com/microblink/web-sdks/tree/main/packages/blinkid-ux-manager"
-}

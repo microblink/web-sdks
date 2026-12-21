@@ -4,7 +4,7 @@
  * @packageDocumentation
  * Camera selection and video display UI for Camera Manager.
  *
- * This entry requires `solid-js`, `@ark-ui/solid`, `solid-zustand`, and `@solid-primitives/keyed`.
+ * This entry requires `solid-js`, `@ark-ui/solid`, and `@solid-primitives/keyed`.
  */
 
 export * from "./ui/createCameraManagerUi";

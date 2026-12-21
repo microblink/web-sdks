@@ -1,0 +1,8 @@
+{
+  "wasm": {
+    "simd": 3752317,
+    "simd-threads": 3804520,
+    "simd-relaxed": 3744705,
+    "simd-relaxed-threads": 3797764
+  }
+}
