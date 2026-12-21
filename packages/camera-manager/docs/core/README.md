@@ -74,6 +74,12 @@ Re-exports [defaultCameraManagerOptions](../index/variables/defaultCameraManager
 
 ***
 
+### defaultDemotedCameraPatterns
+
+Re-exports [defaultDemotedCameraPatterns](../index/variables/defaultDemotedCameraPatterns.md)
+
+***
+
 ### defaultExcludedCameraPatterns
 
 Re-exports [defaultExcludedCameraPatterns](../index/variables/defaultExcludedCameraPatterns.md)

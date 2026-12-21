@@ -1,0 +1,11 @@
+[**@microblink/blinkid**](../README.md)
+
+***
+
+[@microblink/blinkid](../README.md) / PingSdkInitStart
+
+# Type Alias: PingSdkInitStart
+
+> **PingSdkInitStart** = [`PingBase`](../interfaces/PingBase.md)\<`"ping.sdk.init.start"`, `"4.0.0"`, [`PingSdkInitStartData`](PingSdkInitStartData.md)\>
+
+Ping type for ping.sdk.init.start

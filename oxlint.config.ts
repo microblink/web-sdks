@@ -98,18 +98,18 @@ const migratedErrorRules = [
 const migratedRules = Object.fromEntries(migratedErrorRules.map((rule) => [rule, "error"]));
 
 const compatFiles = [
-  "packages/blinkcard/src/**/*.{ts,tsx}",
-  "packages/blinkcard-core/src/**/*.{ts,tsx}",
-  "packages/blinkcard-ux-manager/src/**/*.{ts,tsx}",
-  "packages/blinkcard-worker/src/**/*.{ts,tsx}",
-  "packages/blinkid/src/**/*.{ts,tsx}",
-  "packages/blinkid-core/src/**/*.{ts,tsx}",
-  "packages/blinkid-ux-manager/src/**/*.{ts,tsx}",
-  "packages/blinkid-worker/src/**/*.{ts,tsx}",
-  "packages/blinkid-verify/src/**/*.{ts,tsx}",
-  "packages/blinkid-verify-core/src/**/*.{ts,tsx}",
-  "packages/blinkid-verify-ux-manager/src/**/*.{ts,tsx}",
-  "packages/blinkid-verify-worker/src/**/*.{ts,tsx}",
+  "packages/blinkcard/blinkcard/src/**/*.{ts,tsx}",
+  "packages/blinkcard/blinkcard-core/src/**/*.{ts,tsx}",
+  "packages/blinkcard/blinkcard-ux-manager/src/**/*.{ts,tsx}",
+  "packages/blinkcard/blinkcard-worker/src/**/*.{ts,tsx}",
+  "packages/blinkid/blinkid/src/**/*.{ts,tsx}",
+  "packages/blinkid/blinkid-core/src/**/*.{ts,tsx}",
+  "packages/blinkid/blinkid-ux-manager/src/**/*.{ts,tsx}",
+  "packages/blinkid/blinkid-worker/src/**/*.{ts,tsx}",
+  "packages/blinkid-verify/blinkid-verify/src/**/*.{ts,tsx}",
+  "packages/blinkid-verify/blinkid-verify-core/src/**/*.{ts,tsx}",
+  "packages/blinkid-verify/blinkid-verify-ux-manager/src/**/*.{ts,tsx}",
+  "packages/blinkid-verify/blinkid-verify-worker/src/**/*.{ts,tsx}",
   "packages/camera-manager/src/**/*.{ts,tsx}",
 ];
 

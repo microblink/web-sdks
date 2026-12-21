@@ -1,0 +1,1792 @@
+{
+  "schemaVersion": 2,
+  "sha256": {
+    "Model_02957b97.strop": "da45ed6d057b098ce66f8c4ffce1338c6fe323a591b3941e151f8b645742063a",
+    "Model_0574da24.strop": "ea788d951a0724ec0609b856850fe6f95f319e0077ec15428535a30a0ad664ce",
+    "Model_0f86fb5c.strop": "8afee894037d91bee5ab35413c579d3623dfc383a31454d65e715c2f23f8f138",
+    "Model_11a41e0f.strop": "3c52988115eda6a89cd78c889c04465ba35023ce0c3eeae20dd644b98876b702",
+    "Model_1868703a.strop": "b387a4fff3b64249bdf24946c0db16db0066352f6441190d1c2e79febf8e62ae",
+    "Model_295811fb.strop": "5901c51044cb3391f0b31e507d5cb10503252f38837835512a60d90d382c3e73",
+    "Model_2d5eeff8.strop": "580295cec39530c8a24eda96a36639aeed47f91cbea6bf63f1dad3cd043494b1",
+    "Model_48e189e2.strop": "ea1afb0aec2cd5c638bc96eb35b30b7a4815facd18aeb5f50789a1da529087a7",
+    "Model_5af05652.strop": "56077531cc57b238b8d6c2b308ee7dec5406257800cb1cd773b107d4f9687e1d",
+    "Model_649c20b5.strop": "22ca39fa10383b9c8e4e6c323e085e468a8d430dbf86b339e5891ef77ad24369",
+    "Model_6683cb47.strop": "fab1102012ec72a8fff132d6c94ccf241cd6166f52e12d9692339129aa882d93",
+    "Model_7b97ad87.strop": "7b81572b27da4dd2b1353c986cd715006ff9b49e1935d65525f7f5ef9c4d376f",
+    "Model_7f5a4bc5.strop": "87ecb5b8912fcd4cb558a4aa7f215534814392ea96c4e964af1ace8dfde79794",
+    "Model_8e1dab8a.strop": "5c9b37c85ccf0037dae846ef33938d93dca24aac1668ad8ba39573bbcbc87dab",
+    "Model_8f55b4b8.strop": "74b925cd3176a169e75572373fafea008b64c42ff7b4f3465ba2c02e50b00890",
+    "Model_9455269a.strop": "3a82e2dc9f1b5b6c66329dbe6288004391dc8b59069d90fa8b4d4277680a3519",
+    "Model_a54429ec.strop": "b553941524a30ccdd7bf2ba7ccab31afb4b21139c04708c398ead6dd84c548be",
+    "Model_a91e7e31.strop": "4328944289a37b33f7c4aed76d76dd1873e0318ce63fb40fbeac3123f9e12447",
+    "Model_a958c31c.strop": "2fba066c3ca1965397e2675564ed486af887dfb2413e40c904df35f3613032fc",
+    "Model_de3c93f5.strop": "11c49a6ca0f97b7271cdcbd1581c1ebbed91b8a55dd9fc14d3562cfcb6a12ea7",
+    "ccc_lookup_table.zzip": "25fcbe37707d6bd1f4e0dbc7032700b1099d4b82a5fac20770133834a5431d60"
+  },
+  "packs": [
+    {
+      "filename": "3dfb71de5820b26e.data",
+      "size": 12687520,
+      "files": [
+        {
+          "filename": "Model_02957b97.strop",
+          "offset": 0,
+          "size": 103788
+        },
+        {
+          "filename": "Model_0574da24.strop",
+          "offset": 103788,
+          "size": 388434
+        },
+        {
+          "filename": "Model_0f86fb5c.strop",
+          "offset": 492222,
+          "size": 664167
+        },
+        {
+          "filename": "Model_11a41e0f.strop",
+          "offset": 1156389,
+          "size": 4205
+        },
+        {
+          "filename": "Model_1868703a.strop",
+          "offset": 1160594,
+          "size": 125827
+        },
+        {
+          "filename": "Model_295811fb.strop",
+          "offset": 1286421,
+          "size": 2600447
+        },
+        {
+          "filename": "Model_2d5eeff8.strop",
+          "offset": 3886868,
+          "size": 2868438
+        },
+        {
+          "filename": "Model_48e189e2.strop",
+          "offset": 6755306,
+          "size": 325333
+        },
+        {
+          "filename": "Model_5af05652.strop",
+          "offset": 7080639,
+          "size": 1414293
+        },
+        {
+          "filename": "Model_649c20b5.strop",
+          "offset": 8494932,
+          "size": 1028710
+        },
+        {
+          "filename": "Model_6683cb47.strop",
+          "offset": 9523642,
+          "size": 75980
+        },
+        {
+          "filename": "Model_7b97ad87.strop",
+          "offset": 9599622,
+          "size": 27403
+        },
+        {
+          "filename": "Model_7f5a4bc5.strop",
+          "offset": 9627025,
+          "size": 7200
+        },
+        {
+          "filename": "Model_8e1dab8a.strop",
+          "offset": 9634225,
+          "size": 435943
+        },
+        {
+          "filename": "Model_8f55b4b8.strop",
+          "offset": 10070168,
+          "size": 475661
+        },
+        {
+          "filename": "Model_9455269a.strop",
+          "offset": 10545829,
+          "size": 1424496
+        },
+        {
+          "filename": "Model_a54429ec.strop",
+          "offset": 11970325,
+          "size": 75279
+        },
+        {
+          "filename": "Model_a91e7e31.strop",
+          "offset": 12045604,
+          "size": 269542
+        },
+        {
+          "filename": "Model_a958c31c.strop",
+          "offset": 12315146,
+          "size": 345088
+        },
+        {
+          "filename": "Model_de3c93f5.strop",
+          "offset": 12660234,
+          "size": 6817
+        },
+        {
+          "filename": "ccc_lookup_table.zzip",
+          "offset": 12667051,
+          "size": 20469
+        }
+      ]
+    },
+    {
+      "filename": "6c3f6bc3f8ffed8a.data",
+      "size": 12211859,
+      "files": [
+        {
+          "filename": "Model_02957b97.strop",
+          "offset": 0,
+          "size": 103788
+        },
+        {
+          "filename": "Model_0574da24.strop",
+          "offset": 103788,
+          "size": 388434
+        },
+        {
+          "filename": "Model_0f86fb5c.strop",
+          "offset": 492222,
+          "size": 664167
+        },
+        {
+          "filename": "Model_11a41e0f.strop",
+          "offset": 1156389,
+          "size": 4205
+        },
+        {
+          "filename": "Model_1868703a.strop",
+          "offset": 1160594,
+          "size": 125827
+        },
+        {
+          "filename": "Model_295811fb.strop",
+          "offset": 1286421,
+          "size": 2600447
+        },
+        {
+          "filename": "Model_2d5eeff8.strop",
+          "offset": 3886868,
+          "size": 2868438
+        },
+        {
+          "filename": "Model_48e189e2.strop",
+          "offset": 6755306,
+          "size": 325333
+        },
+        {
+          "filename": "Model_5af05652.strop",
+          "offset": 7080639,
+          "size": 1414293
+        },
+        {
+          "filename": "Model_649c20b5.strop",
+          "offset": 8494932,
+          "size": 1028710
+        },
+        {
+          "filename": "Model_6683cb47.strop",
+          "offset": 9523642,
+          "size": 75980
+        },
+        {
+          "filename": "Model_7b97ad87.strop",
+          "offset": 9599622,
+          "size": 27403
+        },
+        {
+          "filename": "Model_7f5a4bc5.strop",
+          "offset": 9627025,
+          "size": 7200
+        },
+        {
+          "filename": "Model_8e1dab8a.strop",
+          "offset": 9634225,
+          "size": 435943
+        },
+        {
+          "filename": "Model_9455269a.strop",
+          "offset": 10070168,
+          "size": 1424496
+        },
+        {
+          "filename": "Model_a54429ec.strop",
+          "offset": 11494664,
+          "size": 75279
+        },
+        {
+          "filename": "Model_a91e7e31.strop",
+          "offset": 11569943,
+          "size": 269542
+        },
+        {
+          "filename": "Model_a958c31c.strop",
+          "offset": 11839485,
+          "size": 345088
+        },
+        {
+          "filename": "Model_de3c93f5.strop",
+          "offset": 12184573,
+          "size": 6817
+        },
+        {
+          "filename": "ccc_lookup_table.zzip",
+          "offset": 12191390,
+          "size": 20469
+        }
+      ]
+    },
+    {
+      "filename": "c96d85b61e0c54e1.data",
+      "size": 11658810,
+      "files": [
+        {
+          "filename": "Model_02957b97.strop",
+          "offset": 0,
+          "size": 103788
+        },
+        {
+          "filename": "Model_0574da24.strop",
+          "offset": 103788,
+          "size": 388434
+        },
+        {
+          "filename": "Model_0f86fb5c.strop",
+          "offset": 492222,
+          "size": 664167
+        },
+        {
+          "filename": "Model_11a41e0f.strop",
+          "offset": 1156389,
+          "size": 4205
+        },
+        {
+          "filename": "Model_1868703a.strop",
+          "offset": 1160594,
+          "size": 125827
+        },
+        {
+          "filename": "Model_295811fb.strop",
+          "offset": 1286421,
+          "size": 2600447
+        },
+        {
+          "filename": "Model_2d5eeff8.strop",
+          "offset": 3886868,
+          "size": 2868438
+        },
+        {
+          "filename": "Model_48e189e2.strop",
+          "offset": 6755306,
+          "size": 325333
+        },
+        {
+          "filename": "Model_5af05652.strop",
+          "offset": 7080639,
+          "size": 1414293
+        },
+        {
+          "filename": "Model_6683cb47.strop",
+          "offset": 8494932,
+          "size": 75980
+        },
+        {
+          "filename": "Model_7b97ad87.strop",
+          "offset": 8570912,
+          "size": 27403
+        },
+        {
+          "filename": "Model_7f5a4bc5.strop",
+          "offset": 8598315,
+          "size": 7200
+        },
+        {
+          "filename": "Model_8e1dab8a.strop",
+          "offset": 8605515,
+          "size": 435943
+        },
+        {
+          "filename": "Model_8f55b4b8.strop",
+          "offset": 9041458,
+          "size": 475661
+        },
+        {
+          "filename": "Model_9455269a.strop",
+          "offset": 9517119,
+          "size": 1424496
+        },
+        {
+          "filename": "Model_a54429ec.strop",
+          "offset": 10941615,
+          "size": 75279
+        },
+        {
+          "filename": "Model_a91e7e31.strop",
+          "offset": 11016894,
+          "size": 269542
+        },
+        {
+          "filename": "Model_a958c31c.strop",
+          "offset": 11286436,
+          "size": 345088
+        },
+        {
+          "filename": "Model_de3c93f5.strop",
+          "offset": 11631524,
+          "size": 6817
+        },
+        {
+          "filename": "ccc_lookup_table.zzip",
+          "offset": 11638341,
+          "size": 20469
+        }
+      ]
+    },
+    {
+      "filename": "05f884c1e795120e.data",
+      "size": 11183149,
+      "files": [
+        {
+          "filename": "Model_02957b97.strop",
+          "offset": 0,
+          "size": 103788
+        },
+        {
+          "filename": "Model_0574da24.strop",
+          "offset": 103788,
+          "size": 388434
+        },
+        {
+          "filename": "Model_0f86fb5c.strop",
+          "offset": 492222,
+          "size": 664167
+        },
+        {
+          "filename": "Model_11a41e0f.strop",
+          "offset": 1156389,
+          "size": 4205
+        },
+        {
+          "filename": "Model_1868703a.strop",
+          "offset": 1160594,
+          "size": 125827
+        },
+        {
+          "filename": "Model_295811fb.strop",
+          "offset": 1286421,
+          "size": 2600447
+        },
+        {
+          "filename": "Model_2d5eeff8.strop",
+          "offset": 3886868,
+          "size": 2868438
+        },
+        {
+          "filename": "Model_48e189e2.strop",
+          "offset": 6755306,
+          "size": 325333
+        },
+        {
+          "filename": "Model_5af05652.strop",
+          "offset": 7080639,
+          "size": 1414293
+        },
+        {
+          "filename": "Model_6683cb47.strop",
+          "offset": 8494932,
+          "size": 75980
+        },
+        {
+          "filename": "Model_7b97ad87.strop",
+          "offset": 8570912,
+          "size": 27403
+        },
+        {
+          "filename": "Model_7f5a4bc5.strop",
+          "offset": 8598315,
+          "size": 7200
+        },
+        {
+          "filename": "Model_8e1dab8a.strop",
+          "offset": 8605515,
+          "size": 435943
+        },
+        {
+          "filename": "Model_9455269a.strop",
+          "offset": 9041458,
+          "size": 1424496
+        },
+        {
+          "filename": "Model_a54429ec.strop",
+          "offset": 10465954,
+          "size": 75279
+        },
+        {
+          "filename": "Model_a91e7e31.strop",
+          "offset": 10541233,
+          "size": 269542
+        },
+        {
+          "filename": "Model_a958c31c.strop",
+          "offset": 10810775,
+          "size": 345088
+        },
+        {
+          "filename": "Model_de3c93f5.strop",
+          "offset": 11155863,
+          "size": 6817
+        },
+        {
+          "filename": "ccc_lookup_table.zzip",
+          "offset": 11162680,
+          "size": 20469
+        }
+      ]
+    },
+    {
+      "filename": "7ae198e7a747369b.data",
+      "size": 11863143,
+      "files": [
+        {
+          "filename": "Model_02957b97.strop",
+          "offset": 0,
+          "size": 103788
+        },
+        {
+          "filename": "Model_0f86fb5c.strop",
+          "offset": 103788,
+          "size": 664167
+        },
+        {
+          "filename": "Model_11a41e0f.strop",
+          "offset": 767955,
+          "size": 4205
+        },
+        {
+          "filename": "Model_1868703a.strop",
+          "offset": 772160,
+          "size": 125827
+        },
+        {
+          "filename": "Model_295811fb.strop",
+          "offset": 897987,
+          "size": 2600447
+        },
+        {
+          "filename": "Model_2d5eeff8.strop",
+          "offset": 3498434,
+          "size": 2868438
+        },
+        {
+          "filename": "Model_48e189e2.strop",
+          "offset": 6366872,
+          "size": 325333
+        },
+        {
+          "filename": "Model_5af05652.strop",
+          "offset": 6692205,
+          "size": 1414293
+        },
+        {
+          "filename": "Model_649c20b5.strop",
+          "offset": 8106498,
+          "size": 1028710
+        },
+        {
+          "filename": "Model_6683cb47.strop",
+          "offset": 9135208,
+          "size": 75980
+        },
+        {
+          "filename": "Model_7b97ad87.strop",
+          "offset": 9211188,
+          "size": 27403
+        },
+        {
+          "filename": "Model_7f5a4bc5.strop",
+          "offset": 9238591,
+          "size": 7200
+        },
+        {
+          "filename": "Model_8f55b4b8.strop",
+          "offset": 9245791,
+          "size": 475661
+        },
+        {
+          "filename": "Model_9455269a.strop",
+          "offset": 9721452,
+          "size": 1424496
+        },
+        {
+          "filename": "Model_a54429ec.strop",
+          "offset": 11145948,
+          "size": 75279
+        },
+        {
+          "filename": "Model_a91e7e31.strop",
+          "offset": 11221227,
+          "size": 269542
+        },
+        {
+          "filename": "Model_a958c31c.strop",
+          "offset": 11490769,
+          "size": 345088
+        },
+        {
+          "filename": "Model_de3c93f5.strop",
+          "offset": 11835857,
+          "size": 6817
+        },
+        {
+          "filename": "ccc_lookup_table.zzip",
+          "offset": 11842674,
+          "size": 20469
+        }
+      ]
+    },
+    {
+      "filename": "a32612c2a74d7cca.data",
+      "size": 11387482,
+      "files": [
+        {
+          "filename": "Model_02957b97.strop",
+          "offset": 0,
+          "size": 103788
+        },
+        {
+          "filename": "Model_0f86fb5c.strop",
+          "offset": 103788,
+          "size": 664167
+        },
+        {
+          "filename": "Model_11a41e0f.strop",
+          "offset": 767955,
+          "size": 4205
+        },
+        {
+          "filename": "Model_1868703a.strop",
+          "offset": 772160,
+          "size": 125827
+        },
+        {
+          "filename": "Model_295811fb.strop",
+          "offset": 897987,
+          "size": 2600447
+        },
+        {
+          "filename": "Model_2d5eeff8.strop",
+          "offset": 3498434,
+          "size": 2868438
+        },
+        {
+          "filename": "Model_48e189e2.strop",
+          "offset": 6366872,
+          "size": 325333
+        },
+        {
+          "filename": "Model_5af05652.strop",
+          "offset": 6692205,
+          "size": 1414293
+        },
+        {
+          "filename": "Model_649c20b5.strop",
+          "offset": 8106498,
+          "size": 1028710
+        },
+        {
+          "filename": "Model_6683cb47.strop",
+          "offset": 9135208,
+          "size": 75980
+        },
+        {
+          "filename": "Model_7b97ad87.strop",
+          "offset": 9211188,
+          "size": 27403
+        },
+        {
+          "filename": "Model_7f5a4bc5.strop",
+          "offset": 9238591,
+          "size": 7200
+        },
+        {
+          "filename": "Model_9455269a.strop",
+          "offset": 9245791,
+          "size": 1424496
+        },
+        {
+          "filename": "Model_a54429ec.strop",
+          "offset": 10670287,
+          "size": 75279
+        },
+        {
+          "filename": "Model_a91e7e31.strop",
+          "offset": 10745566,
+          "size": 269542
+        },
+        {
+          "filename": "Model_a958c31c.strop",
+          "offset": 11015108,
+          "size": 345088
+        },
+        {
+          "filename": "Model_de3c93f5.strop",
+          "offset": 11360196,
+          "size": 6817
+        },
+        {
+          "filename": "ccc_lookup_table.zzip",
+          "offset": 11367013,
+          "size": 20469
+        }
+      ]
+    },
+    {
+      "filename": "b7285c218e4a7bd6.data",
+      "size": 10834433,
+      "files": [
+        {
+          "filename": "Model_02957b97.strop",
+          "offset": 0,
+          "size": 103788
+        },
+        {
+          "filename": "Model_0f86fb5c.strop",
+          "offset": 103788,
+          "size": 664167
+        },
+        {
+          "filename": "Model_11a41e0f.strop",
+          "offset": 767955,
+          "size": 4205
+        },
+        {
+          "filename": "Model_1868703a.strop",
+          "offset": 772160,
+          "size": 125827
+        },
+        {
+          "filename": "Model_295811fb.strop",
+          "offset": 897987,
+          "size": 2600447
+        },
+        {
+          "filename": "Model_2d5eeff8.strop",
+          "offset": 3498434,
+          "size": 2868438
+        },
+        {
+          "filename": "Model_48e189e2.strop",
+          "offset": 6366872,
+          "size": 325333
+        },
+        {
+          "filename": "Model_5af05652.strop",
+          "offset": 6692205,
+          "size": 1414293
+        },
+        {
+          "filename": "Model_6683cb47.strop",
+          "offset": 8106498,
+          "size": 75980
+        },
+        {
+          "filename": "Model_7b97ad87.strop",
+          "offset": 8182478,
+          "size": 27403
+        },
+        {
+          "filename": "Model_7f5a4bc5.strop",
+          "offset": 8209881,
+          "size": 7200
+        },
+        {
+          "filename": "Model_8f55b4b8.strop",
+          "offset": 8217081,
+          "size": 475661
+        },
+        {
+          "filename": "Model_9455269a.strop",
+          "offset": 8692742,
+          "size": 1424496
+        },
+        {
+          "filename": "Model_a54429ec.strop",
+          "offset": 10117238,
+          "size": 75279
+        },
+        {
+          "filename": "Model_a91e7e31.strop",
+          "offset": 10192517,
+          "size": 269542
+        },
+        {
+          "filename": "Model_a958c31c.strop",
+          "offset": 10462059,
+          "size": 345088
+        },
+        {
+          "filename": "Model_de3c93f5.strop",
+          "offset": 10807147,
+          "size": 6817
+        },
+        {
+          "filename": "ccc_lookup_table.zzip",
+          "offset": 10813964,
+          "size": 20469
+        }
+      ]
+    },
+    {
+      "filename": "dd399cad58177687.data",
+      "size": 10358772,
+      "files": [
+        {
+          "filename": "Model_02957b97.strop",
+          "offset": 0,
+          "size": 103788
+        },
+        {
+          "filename": "Model_0f86fb5c.strop",
+          "offset": 103788,
+          "size": 664167
+        },
+        {
+          "filename": "Model_11a41e0f.strop",
+          "offset": 767955,
+          "size": 4205
+        },
+        {
+          "filename": "Model_1868703a.strop",
+          "offset": 772160,
+          "size": 125827
+        },
+        {
+          "filename": "Model_295811fb.strop",
+          "offset": 897987,
+          "size": 2600447
+        },
+        {
+          "filename": "Model_2d5eeff8.strop",
+          "offset": 3498434,
+          "size": 2868438
+        },
+        {
+          "filename": "Model_48e189e2.strop",
+          "offset": 6366872,
+          "size": 325333
+        },
+        {
+          "filename": "Model_5af05652.strop",
+          "offset": 6692205,
+          "size": 1414293
+        },
+        {
+          "filename": "Model_6683cb47.strop",
+          "offset": 8106498,
+          "size": 75980
+        },
+        {
+          "filename": "Model_7b97ad87.strop",
+          "offset": 8182478,
+          "size": 27403
+        },
+        {
+          "filename": "Model_7f5a4bc5.strop",
+          "offset": 8209881,
+          "size": 7200
+        },
+        {
+          "filename": "Model_9455269a.strop",
+          "offset": 8217081,
+          "size": 1424496
+        },
+        {
+          "filename": "Model_a54429ec.strop",
+          "offset": 9641577,
+          "size": 75279
+        },
+        {
+          "filename": "Model_a91e7e31.strop",
+          "offset": 9716856,
+          "size": 269542
+        },
+        {
+          "filename": "Model_a958c31c.strop",
+          "offset": 9986398,
+          "size": 345088
+        },
+        {
+          "filename": "Model_de3c93f5.strop",
+          "offset": 10331486,
+          "size": 6817
+        },
+        {
+          "filename": "ccc_lookup_table.zzip",
+          "offset": 10338303,
+          "size": 20469
+        }
+      ]
+    },
+    {
+      "filename": "3d39c0b8c3185ff5.data",
+      "size": 5458540,
+      "files": [
+        {
+          "filename": "Model_02957b97.strop",
+          "offset": 0,
+          "size": 103788
+        },
+        {
+          "filename": "Model_0574da24.strop",
+          "offset": 103788,
+          "size": 388434
+        },
+        {
+          "filename": "Model_0f86fb5c.strop",
+          "offset": 492222,
+          "size": 664167
+        },
+        {
+          "filename": "Model_11a41e0f.strop",
+          "offset": 1156389,
+          "size": 4205
+        },
+        {
+          "filename": "Model_1868703a.strop",
+          "offset": 1160594,
+          "size": 125827
+        },
+        {
+          "filename": "Model_649c20b5.strop",
+          "offset": 1286421,
+          "size": 1028710
+        },
+        {
+          "filename": "Model_6683cb47.strop",
+          "offset": 2315131,
+          "size": 75980
+        },
+        {
+          "filename": "Model_7b97ad87.strop",
+          "offset": 2391111,
+          "size": 27403
+        },
+        {
+          "filename": "Model_7f5a4bc5.strop",
+          "offset": 2418514,
+          "size": 7200
+        },
+        {
+          "filename": "Model_8e1dab8a.strop",
+          "offset": 2425714,
+          "size": 435943
+        },
+        {
+          "filename": "Model_8f55b4b8.strop",
+          "offset": 2861657,
+          "size": 475661
+        },
+        {
+          "filename": "Model_9455269a.strop",
+          "offset": 3337318,
+          "size": 1424496
+        },
+        {
+          "filename": "Model_a54429ec.strop",
+          "offset": 4761814,
+          "size": 75279
+        },
+        {
+          "filename": "Model_a91e7e31.strop",
+          "offset": 4837093,
+          "size": 269542
+        },
+        {
+          "filename": "Model_a958c31c.strop",
+          "offset": 5106635,
+          "size": 345088
+        },
+        {
+          "filename": "Model_de3c93f5.strop",
+          "offset": 5451723,
+          "size": 6817
+        }
+      ]
+    },
+    {
+      "filename": "5cfbd61703deae9b.data",
+      "size": 4429830,
+      "files": [
+        {
+          "filename": "Model_02957b97.strop",
+          "offset": 0,
+          "size": 103788
+        },
+        {
+          "filename": "Model_0574da24.strop",
+          "offset": 103788,
+          "size": 388434
+        },
+        {
+          "filename": "Model_0f86fb5c.strop",
+          "offset": 492222,
+          "size": 664167
+        },
+        {
+          "filename": "Model_11a41e0f.strop",
+          "offset": 1156389,
+          "size": 4205
+        },
+        {
+          "filename": "Model_1868703a.strop",
+          "offset": 1160594,
+          "size": 125827
+        },
+        {
+          "filename": "Model_6683cb47.strop",
+          "offset": 1286421,
+          "size": 75980
+        },
+        {
+          "filename": "Model_7b97ad87.strop",
+          "offset": 1362401,
+          "size": 27403
+        },
+        {
+          "filename": "Model_7f5a4bc5.strop",
+          "offset": 1389804,
+          "size": 7200
+        },
+        {
+          "filename": "Model_8e1dab8a.strop",
+          "offset": 1397004,
+          "size": 435943
+        },
+        {
+          "filename": "Model_8f55b4b8.strop",
+          "offset": 1832947,
+          "size": 475661
+        },
+        {
+          "filename": "Model_9455269a.strop",
+          "offset": 2308608,
+          "size": 1424496
+        },
+        {
+          "filename": "Model_a54429ec.strop",
+          "offset": 3733104,
+          "size": 75279
+        },
+        {
+          "filename": "Model_a91e7e31.strop",
+          "offset": 3808383,
+          "size": 269542
+        },
+        {
+          "filename": "Model_a958c31c.strop",
+          "offset": 4077925,
+          "size": 345088
+        },
+        {
+          "filename": "Model_de3c93f5.strop",
+          "offset": 4423013,
+          "size": 6817
+        }
+      ]
+    },
+    {
+      "filename": "6184c0ec57c73ce2.data",
+      "size": 4982879,
+      "files": [
+        {
+          "filename": "Model_02957b97.strop",
+          "offset": 0,
+          "size": 103788
+        },
+        {
+          "filename": "Model_0574da24.strop",
+          "offset": 103788,
+          "size": 388434
+        },
+        {
+          "filename": "Model_0f86fb5c.strop",
+          "offset": 492222,
+          "size": 664167
+        },
+        {
+          "filename": "Model_11a41e0f.strop",
+          "offset": 1156389,
+          "size": 4205
+        },
+        {
+          "filename": "Model_1868703a.strop",
+          "offset": 1160594,
+          "size": 125827
+        },
+        {
+          "filename": "Model_649c20b5.strop",
+          "offset": 1286421,
+          "size": 1028710
+        },
+        {
+          "filename": "Model_6683cb47.strop",
+          "offset": 2315131,
+          "size": 75980
+        },
+        {
+          "filename": "Model_7b97ad87.strop",
+          "offset": 2391111,
+          "size": 27403
+        },
+        {
+          "filename": "Model_7f5a4bc5.strop",
+          "offset": 2418514,
+          "size": 7200
+        },
+        {
+          "filename": "Model_8e1dab8a.strop",
+          "offset": 2425714,
+          "size": 435943
+        },
+        {
+          "filename": "Model_9455269a.strop",
+          "offset": 2861657,
+          "size": 1424496
+        },
+        {
+          "filename": "Model_a54429ec.strop",
+          "offset": 4286153,
+          "size": 75279
+        },
+        {
+          "filename": "Model_a91e7e31.strop",
+          "offset": 4361432,
+          "size": 269542
+        },
+        {
+          "filename": "Model_a958c31c.strop",
+          "offset": 4630974,
+          "size": 345088
+        },
+        {
+          "filename": "Model_de3c93f5.strop",
+          "offset": 4976062,
+          "size": 6817
+        }
+      ]
+    },
+    {
+      "filename": "1646d03464a053ed.data",
+      "size": 4634163,
+      "files": [
+        {
+          "filename": "Model_02957b97.strop",
+          "offset": 0,
+          "size": 103788
+        },
+        {
+          "filename": "Model_0f86fb5c.strop",
+          "offset": 103788,
+          "size": 664167
+        },
+        {
+          "filename": "Model_11a41e0f.strop",
+          "offset": 767955,
+          "size": 4205
+        },
+        {
+          "filename": "Model_1868703a.strop",
+          "offset": 772160,
+          "size": 125827
+        },
+        {
+          "filename": "Model_649c20b5.strop",
+          "offset": 897987,
+          "size": 1028710
+        },
+        {
+          "filename": "Model_6683cb47.strop",
+          "offset": 1926697,
+          "size": 75980
+        },
+        {
+          "filename": "Model_7b97ad87.strop",
+          "offset": 2002677,
+          "size": 27403
+        },
+        {
+          "filename": "Model_7f5a4bc5.strop",
+          "offset": 2030080,
+          "size": 7200
+        },
+        {
+          "filename": "Model_8f55b4b8.strop",
+          "offset": 2037280,
+          "size": 475661
+        },
+        {
+          "filename": "Model_9455269a.strop",
+          "offset": 2512941,
+          "size": 1424496
+        },
+        {
+          "filename": "Model_a54429ec.strop",
+          "offset": 3937437,
+          "size": 75279
+        },
+        {
+          "filename": "Model_a91e7e31.strop",
+          "offset": 4012716,
+          "size": 269542
+        },
+        {
+          "filename": "Model_a958c31c.strop",
+          "offset": 4282258,
+          "size": 345088
+        },
+        {
+          "filename": "Model_de3c93f5.strop",
+          "offset": 4627346,
+          "size": 6817
+        }
+      ]
+    },
+    {
+      "filename": "fba634c89ce519a5.data",
+      "size": 3954169,
+      "files": [
+        {
+          "filename": "Model_02957b97.strop",
+          "offset": 0,
+          "size": 103788
+        },
+        {
+          "filename": "Model_0574da24.strop",
+          "offset": 103788,
+          "size": 388434
+        },
+        {
+          "filename": "Model_0f86fb5c.strop",
+          "offset": 492222,
+          "size": 664167
+        },
+        {
+          "filename": "Model_11a41e0f.strop",
+          "offset": 1156389,
+          "size": 4205
+        },
+        {
+          "filename": "Model_1868703a.strop",
+          "offset": 1160594,
+          "size": 125827
+        },
+        {
+          "filename": "Model_6683cb47.strop",
+          "offset": 1286421,
+          "size": 75980
+        },
+        {
+          "filename": "Model_7b97ad87.strop",
+          "offset": 1362401,
+          "size": 27403
+        },
+        {
+          "filename": "Model_7f5a4bc5.strop",
+          "offset": 1389804,
+          "size": 7200
+        },
+        {
+          "filename": "Model_8e1dab8a.strop",
+          "offset": 1397004,
+          "size": 435943
+        },
+        {
+          "filename": "Model_9455269a.strop",
+          "offset": 1832947,
+          "size": 1424496
+        },
+        {
+          "filename": "Model_a54429ec.strop",
+          "offset": 3257443,
+          "size": 75279
+        },
+        {
+          "filename": "Model_a91e7e31.strop",
+          "offset": 3332722,
+          "size": 269542
+        },
+        {
+          "filename": "Model_a958c31c.strop",
+          "offset": 3602264,
+          "size": 345088
+        },
+        {
+          "filename": "Model_de3c93f5.strop",
+          "offset": 3947352,
+          "size": 6817
+        }
+      ]
+    },
+    {
+      "filename": "c111d993e3bddca4.data",
+      "size": 4158502,
+      "files": [
+        {
+          "filename": "Model_02957b97.strop",
+          "offset": 0,
+          "size": 103788
+        },
+        {
+          "filename": "Model_0f86fb5c.strop",
+          "offset": 103788,
+          "size": 664167
+        },
+        {
+          "filename": "Model_11a41e0f.strop",
+          "offset": 767955,
+          "size": 4205
+        },
+        {
+          "filename": "Model_1868703a.strop",
+          "offset": 772160,
+          "size": 125827
+        },
+        {
+          "filename": "Model_649c20b5.strop",
+          "offset": 897987,
+          "size": 1028710
+        },
+        {
+          "filename": "Model_6683cb47.strop",
+          "offset": 1926697,
+          "size": 75980
+        },
+        {
+          "filename": "Model_7b97ad87.strop",
+          "offset": 2002677,
+          "size": 27403
+        },
+        {
+          "filename": "Model_7f5a4bc5.strop",
+          "offset": 2030080,
+          "size": 7200
+        },
+        {
+          "filename": "Model_9455269a.strop",
+          "offset": 2037280,
+          "size": 1424496
+        },
+        {
+          "filename": "Model_a54429ec.strop",
+          "offset": 3461776,
+          "size": 75279
+        },
+        {
+          "filename": "Model_a91e7e31.strop",
+          "offset": 3537055,
+          "size": 269542
+        },
+        {
+          "filename": "Model_a958c31c.strop",
+          "offset": 3806597,
+          "size": 345088
+        },
+        {
+          "filename": "Model_de3c93f5.strop",
+          "offset": 4151685,
+          "size": 6817
+        }
+      ]
+    },
+    {
+      "filename": "fc38fcbad7c83021.data",
+      "size": 3605453,
+      "files": [
+        {
+          "filename": "Model_02957b97.strop",
+          "offset": 0,
+          "size": 103788
+        },
+        {
+          "filename": "Model_0f86fb5c.strop",
+          "offset": 103788,
+          "size": 664167
+        },
+        {
+          "filename": "Model_11a41e0f.strop",
+          "offset": 767955,
+          "size": 4205
+        },
+        {
+          "filename": "Model_1868703a.strop",
+          "offset": 772160,
+          "size": 125827
+        },
+        {
+          "filename": "Model_6683cb47.strop",
+          "offset": 897987,
+          "size": 75980
+        },
+        {
+          "filename": "Model_7b97ad87.strop",
+          "offset": 973967,
+          "size": 27403
+        },
+        {
+          "filename": "Model_7f5a4bc5.strop",
+          "offset": 1001370,
+          "size": 7200
+        },
+        {
+          "filename": "Model_8f55b4b8.strop",
+          "offset": 1008570,
+          "size": 475661
+        },
+        {
+          "filename": "Model_9455269a.strop",
+          "offset": 1484231,
+          "size": 1424496
+        },
+        {
+          "filename": "Model_a54429ec.strop",
+          "offset": 2908727,
+          "size": 75279
+        },
+        {
+          "filename": "Model_a91e7e31.strop",
+          "offset": 2984006,
+          "size": 269542
+        },
+        {
+          "filename": "Model_a958c31c.strop",
+          "offset": 3253548,
+          "size": 345088
+        },
+        {
+          "filename": "Model_de3c93f5.strop",
+          "offset": 3598636,
+          "size": 6817
+        }
+      ]
+    },
+    {
+      "filename": "14699cac03976c99.data",
+      "size": 3129792,
+      "files": [
+        {
+          "filename": "Model_02957b97.strop",
+          "offset": 0,
+          "size": 103788
+        },
+        {
+          "filename": "Model_0f86fb5c.strop",
+          "offset": 103788,
+          "size": 664167
+        },
+        {
+          "filename": "Model_11a41e0f.strop",
+          "offset": 767955,
+          "size": 4205
+        },
+        {
+          "filename": "Model_1868703a.strop",
+          "offset": 772160,
+          "size": 125827
+        },
+        {
+          "filename": "Model_6683cb47.strop",
+          "offset": 897987,
+          "size": 75980
+        },
+        {
+          "filename": "Model_7b97ad87.strop",
+          "offset": 973967,
+          "size": 27403
+        },
+        {
+          "filename": "Model_7f5a4bc5.strop",
+          "offset": 1001370,
+          "size": 7200
+        },
+        {
+          "filename": "Model_9455269a.strop",
+          "offset": 1008570,
+          "size": 1424496
+        },
+        {
+          "filename": "Model_a54429ec.strop",
+          "offset": 2433066,
+          "size": 75279
+        },
+        {
+          "filename": "Model_a91e7e31.strop",
+          "offset": 2508345,
+          "size": 269542
+        },
+        {
+          "filename": "Model_a958c31c.strop",
+          "offset": 2777887,
+          "size": 345088
+        },
+        {
+          "filename": "Model_de3c93f5.strop",
+          "offset": 3122975,
+          "size": 6817
+        }
+      ]
+    },
+    {
+      "filename": "88790a2339b4a922.data",
+      "size": 824377,
+      "files": [
+        {
+          "filename": "Model_0574da24.strop",
+          "offset": 0,
+          "size": 388434
+        },
+        {
+          "filename": "Model_8e1dab8a.strop",
+          "offset": 388434,
+          "size": 435943
+        }
+      ]
+    }
+  ],
+  "configurations": [
+    {
+      "modules": [
+        "barcode"
+      ],
+      "otaFilenames": [
+        "knowledge-database.zzip"
+      ]
+    },
+    {
+      "modules": [
+        "barcode",
+        "enhancedPdf417"
+      ],
+      "pack": "88790a2339b4a922.data",
+      "otaFilenames": [
+        "knowledge-database.zzip"
+      ]
+    },
+    {
+      "modules": [
+        "documentCapture"
+      ],
+      "pack": "14699cac03976c99.data",
+      "otaFilenames": [
+        "knowledge-database.zzip",
+        "serialized-embedder-database.bin"
+      ]
+    },
+    {
+      "modules": [
+        "documentCapture",
+        "viz"
+      ],
+      "pack": "dd399cad58177687.data",
+      "otaFilenames": [
+        "knowledge-database.zzip",
+        "serialized-embedder-database.bin",
+        "template-database.zzip"
+      ]
+    },
+    {
+      "modules": [
+        "documentCapture",
+        "barcode"
+      ],
+      "pack": "14699cac03976c99.data",
+      "otaFilenames": [
+        "knowledge-database.zzip",
+        "serialized-embedder-database.bin"
+      ]
+    },
+    {
+      "modules": [
+        "documentCapture",
+        "barcode",
+        "viz"
+      ],
+      "pack": "dd399cad58177687.data",
+      "otaFilenames": [
+        "knowledge-database.zzip",
+        "serialized-embedder-database.bin",
+        "template-database.zzip"
+      ]
+    },
+    {
+      "modules": [
+        "documentCapture",
+        "barcode",
+        "enhancedPdf417"
+      ],
+      "pack": "fba634c89ce519a5.data",
+      "otaFilenames": [
+        "knowledge-database.zzip",
+        "serialized-embedder-database.bin"
+      ]
+    },
+    {
+      "modules": [
+        "documentCapture",
+        "barcode",
+        "enhancedPdf417",
+        "viz"
+      ],
+      "pack": "05f884c1e795120e.data",
+      "otaFilenames": [
+        "knowledge-database.zzip",
+        "serialized-embedder-database.bin",
+        "template-database.zzip"
+      ]
+    },
+    {
+      "modules": [
+        "documentCapture",
+        "signatureImage"
+      ],
+      "pack": "fc38fcbad7c83021.data",
+      "otaFilenames": [
+        "knowledge-database.zzip",
+        "serialized-embedder-database.bin"
+      ]
+    },
+    {
+      "modules": [
+        "documentCapture",
+        "signatureImage",
+        "viz"
+      ],
+      "pack": "b7285c218e4a7bd6.data",
+      "otaFilenames": [
+        "knowledge-database.zzip",
+        "serialized-embedder-database.bin",
+        "template-database.zzip"
+      ]
+    },
+    {
+      "modules": [
+        "documentCapture",
+        "signatureImage",
+        "barcode"
+      ],
+      "pack": "fc38fcbad7c83021.data",
+      "otaFilenames": [
+        "knowledge-database.zzip",
+        "serialized-embedder-database.bin"
+      ]
+    },
+    {
+      "modules": [
+        "documentCapture",
+        "signatureImage",
+        "barcode",
+        "viz"
+      ],
+      "pack": "b7285c218e4a7bd6.data",
+      "otaFilenames": [
+        "knowledge-database.zzip",
+        "serialized-embedder-database.bin",
+        "template-database.zzip"
+      ]
+    },
+    {
+      "modules": [
+        "documentCapture",
+        "signatureImage",
+        "barcode",
+        "enhancedPdf417"
+      ],
+      "pack": "5cfbd61703deae9b.data",
+      "otaFilenames": [
+        "knowledge-database.zzip",
+        "serialized-embedder-database.bin"
+      ]
+    },
+    {
+      "modules": [
+        "documentCapture",
+        "signatureImage",
+        "barcode",
+        "enhancedPdf417",
+        "viz"
+      ],
+      "pack": "c96d85b61e0c54e1.data",
+      "otaFilenames": [
+        "knowledge-database.zzip",
+        "serialized-embedder-database.bin",
+        "template-database.zzip"
+      ]
+    },
+    {
+      "modules": [
+        "documentCapture",
+        "faceImage"
+      ],
+      "pack": "c111d993e3bddca4.data",
+      "otaFilenames": [
+        "knowledge-database.zzip",
+        "serialized-embedder-database.bin"
+      ]
+    },
+    {
+      "modules": [
+        "documentCapture",
+        "faceImage",
+        "viz"
+      ],
+      "pack": "a32612c2a74d7cca.data",
+      "otaFilenames": [
+        "knowledge-database.zzip",
+        "serialized-embedder-database.bin",
+        "template-database.zzip"
+      ]
+    },
+    {
+      "modules": [
+        "documentCapture",
+        "faceImage",
+        "barcode"
+      ],
+      "pack": "c111d993e3bddca4.data",
+      "otaFilenames": [
+        "knowledge-database.zzip",
+        "serialized-embedder-database.bin"
+      ]
+    },
+    {
+      "modules": [
+        "documentCapture",
+        "faceImage",
+        "barcode",
+        "viz"
+      ],
+      "pack": "a32612c2a74d7cca.data",
+      "otaFilenames": [
+        "knowledge-database.zzip",
+        "serialized-embedder-database.bin",
+        "template-database.zzip"
+      ]
+    },
+    {
+      "modules": [
+        "documentCapture",
+        "faceImage",
+        "barcode",
+        "enhancedPdf417"
+      ],
+      "pack": "6184c0ec57c73ce2.data",
+      "otaFilenames": [
+        "knowledge-database.zzip",
+        "serialized-embedder-database.bin"
+      ]
+    },
+    {
+      "modules": [
+        "documentCapture",
+        "faceImage",
+        "barcode",
+        "enhancedPdf417",
+        "viz"
+      ],
+      "pack": "6c3f6bc3f8ffed8a.data",
+      "otaFilenames": [
+        "knowledge-database.zzip",
+        "serialized-embedder-database.bin",
+        "template-database.zzip"
+      ]
+    },
+    {
+      "modules": [
+        "documentCapture",
+        "faceImage",
+        "signatureImage"
+      ],
+      "pack": "1646d03464a053ed.data",
+      "otaFilenames": [
+        "knowledge-database.zzip",
+        "serialized-embedder-database.bin"
+      ]
+    },
+    {
+      "modules": [
+        "documentCapture",
+        "faceImage",
+        "signatureImage",
+        "viz"
+      ],
+      "pack": "7ae198e7a747369b.data",
+      "otaFilenames": [
+        "knowledge-database.zzip",
+        "serialized-embedder-database.bin",
+        "template-database.zzip"
+      ]
+    },
+    {
+      "modules": [
+        "documentCapture",
+        "faceImage",
+        "signatureImage",
+        "barcode"
+      ],
+      "pack": "1646d03464a053ed.data",
+      "otaFilenames": [
+        "knowledge-database.zzip",
+        "serialized-embedder-database.bin"
+      ]
+    },
+    {
+      "modules": [
+        "documentCapture",
+        "faceImage",
+        "signatureImage",
+        "barcode",
+        "viz"
+      ],
+      "pack": "7ae198e7a747369b.data",
+      "otaFilenames": [
+        "knowledge-database.zzip",
+        "serialized-embedder-database.bin",
+        "template-database.zzip"
+      ]
+    },
+    {
+      "modules": [
+        "documentCapture",
+        "faceImage",
+        "signatureImage",
+        "barcode",
+        "enhancedPdf417"
+      ],
+      "pack": "3d39c0b8c3185ff5.data",
+      "otaFilenames": [
+        "knowledge-database.zzip",
+        "serialized-embedder-database.bin"
+      ]
+    },
+    {
+      "modules": [
+        "documentCapture",
+        "faceImage",
+        "signatureImage",
+        "barcode",
+        "enhancedPdf417",
+        "viz"
+      ],
+      "pack": "3dfb71de5820b26e.data",
+      "otaFilenames": [
+        "knowledge-database.zzip",
+        "serialized-embedder-database.bin",
+        "template-database.zzip"
+      ]
+    }
+  ]
+}

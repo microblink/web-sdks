@@ -3,7 +3,14 @@
 import { describe, expect, test } from "vitest";
 
 import { Camera, FacingMode, VideoResolutionName } from "./Camera";
-import { createConstraints, scoreCameraCapabilities, filterCamerasByFacing, findIdealCamera } from "./cameraUtils";
+import {
+  createConstraints,
+  scoreCameraCapabilities,
+  filterCamerasByFacing,
+  findIdealCamera,
+  matchesCameraNamePattern,
+  getAutoSelectionCandidates,
+} from "./cameraUtils";
 
 /** A mock camera class for testing. */
 class MockCamera extends Camera {
@@ -188,6 +195,30 @@ describe("filterCamerasByFacing", () => {
     const cameras = [new MockCamera("Unknown Camera 1"), new MockCamera("Unknown Camera 2")];
     const filtered = filterCamerasByFacing(cameras, "back");
     expect(filtered).toHaveLength(0);
+  });
+});
+
+describe("matchesCameraNamePattern", () => {
+  test("matches case-insensitively on part of the name and ignores empty patterns", () => {
+    const camera = new MockCamera("OBS Virtual Camera");
+
+    expect(matchesCameraNamePattern(camera, ["VIRTUAL"])).toBe(true);
+    expect(matchesCameraNamePattern(camera, ["", "webcam"])).toBe(false);
+  });
+});
+
+describe("getAutoSelectionCandidates", () => {
+  test("drops demoted cameras when another camera exists", () => {
+    const real = new MockCamera("FaceTime HD Camera");
+    const virtual = new MockCamera("OBS Virtual Camera");
+
+    expect(getAutoSelectionCandidates([real, virtual], ["virtual"])).toEqual([real]);
+  });
+
+  test("keeps demoted cameras when they are the only option", () => {
+    const virtual = new MockCamera("OBS Virtual Camera");
+
+    expect(getAutoSelectionCandidates([virtual], ["virtual"])).toEqual([virtual]);
   });
 });
 

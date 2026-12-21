@@ -1,6 +1,6 @@
 {
   "name": "@microblink/camera-manager",
-  "version": "8.2.1",
+  "version": "8.3.0",
   "description": "Manages cameras and stream, provides both a headless component and a UI component",
   "keywords": [],
   "license": "ISC",
@@ -83,6 +83,7 @@
     "publint": "catalog:publish",
     "rimraf": "catalog:utils",
     "sass": "catalog:ui",
+    "solid-zustand": "catalog:ui",
     "tsx": "catalog:typescript",
     "typedoc": "catalog:typescript",
     "typedoc-plugin-markdown": "catalog:publish",
@@ -101,8 +102,7 @@
   "peerDependencies": {
     "@ark-ui/solid": "catalog:ui",
     "@solid-primitives/keyed": "catalog:ui",
-    "solid-js": "catalog:ui",
-    "solid-zustand": "catalog:ui"
+    "solid-js": "catalog:ui"
   },
   "peerDependenciesMeta": {
     "@ark-ui/solid": {
@@ -112,9 +112,6 @@
       "optional": true
     },
     "solid-js": {
-      "optional": true
-    },
-    "solid-zustand": {
       "optional": true
     }
   },
