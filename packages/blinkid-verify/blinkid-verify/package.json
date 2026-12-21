@@ -1,6 +1,6 @@
 {
   "name": "@microblink/blinkid-verify",
-  "version": "4001.0.0",
+  "version": "4001.0.1",
   "description": "All-in-one BlinkID Verify browser SDK for fast and accurate ID verification in web applications.",
   "keywords": [
     "aml",

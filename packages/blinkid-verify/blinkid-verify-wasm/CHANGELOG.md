@@ -1,5 +1,7 @@
 # @microblink/blinkid-verify-wasm
 
+## 4001.0.1
+
 ## 4001.0.0
 
 ### Patch Changes
