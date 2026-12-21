@@ -1,0 +1,40 @@
+{
+  "$schema": "https://unpkg.com/knip@6/schema.json",
+  "tags": ["-lintignore"],
+  "svgo": true,
+  "oxlint": true,
+  "ignoreWorkspaces": [
+    // ".",
+    "apps/examples/*/*",
+    "packages/shared/tsconfig",
+  ],
+  "workspaces": {
+    "packages/**": {
+      "project": ["**/*.{js,cjs,mjs,jsx,ts,cts,mts,tsx}", "!**/locales/**"],
+    },
+    "packages/shared/analytics": {
+      "entry": ["scripts/*.mts"],
+      "project": ["**/*.{js,cjs,mjs,jsx,ts,cts,mts,tsx}", "!**/locales/**"],
+    },
+    "packages/blinkcard/blinkcard-ux-manager": {
+      "project": ["**/*.{js,cjs,mjs,jsx,ts,cts,mts,tsx}", "!**/locales/**"],
+    },
+    "packages/blinkid/blinkid-ux-manager": {
+      "project": ["**/*.{js,cjs,mjs,jsx,ts,cts,mts,tsx}", "!**/locales/**"],
+    },
+    "packages/camera-manager": {
+      "project": ["**/*.{js,cjs,mjs,jsx,ts,cts,mts,tsx}", "!**/locales/**"],
+    },
+    "packages/blinkid/blinkid": {
+      "project": ["**/*.{js,cjs,mjs,jsx,ts,cts,mts,tsx}", "!**/locales/**"],
+    },
+    "packages/blinkid-verify/blinkid-verify-wasm": {
+      "project": ["**/*.{js,cjs,mjs,jsx,ts,cts,mts,tsx}", "!**/locales/**"],
+      "ignoreDependencies": ["@bufbuild/protoc-gen-es"],
+      "ignoreIssues": {
+        // Generated protobuf code. This file is copied to the public repo, so do not name private source paths here.
+        "**/gen/**": ["exports", "types"],
+      },
+    },
+  },
+}

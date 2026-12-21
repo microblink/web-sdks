@@ -292,13 +292,12 @@ export class VideoFrameProcessor {
     // Resize canvas if needed
     this.#updateCanvasSize(w, h);
 
-    // Prepare buffer
-    // Check for detached buffer
+    // The previous consumer did not return the buffer; the size check below replaces it (detached length is 0)
     if (this.isBufferDetached()) {
-      throw new Error("Buffer is detached!");
+      console.warn("Frame buffer is detached, allocating a new one");
     }
 
-    // Ensure buffer size matches requirements
+    // Allocate a new buffer if sizes differ or the previous one was detached
     if (!this.#buffer || this.#buffer.length !== requiredSize) {
       this.#buffer = new Uint8ClampedArray(requiredSize);
     }

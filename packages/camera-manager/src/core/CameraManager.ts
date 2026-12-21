@@ -9,11 +9,19 @@ import { Camera, FacingMode, VideoResolutionName } from "./Camera";
 import { nativeCaptureHooks, type CameraCaptureHooks } from "./CameraCaptureHooks";
 import { CameraError } from "./cameraError";
 import {
+  defaultDemotedCameraPatterns,
   PlaybackState,
   resetCameraManagerStore as resetStore,
   cameraManagerStore as store,
 } from "./cameraManagerStore";
-import { askForCameraPermission, createCameras, findIdealCamera, obtainVideoInputDevices } from "./cameraUtils";
+import {
+  askForCameraPermission,
+  createCameras,
+  findIdealCamera,
+  matchesCameraNamePattern,
+  obtainVideoInputDevices,
+  getAutoSelectionCandidates,
+} from "./cameraUtils";
 import { asError } from "./utils";
 import {
   ExtractionArea,
@@ -243,19 +251,29 @@ export class CameraManager {
     store.setState({ excludedCameraNamePatterns: [...patterns] });
   }
 
+  /**
+   * Sets the camera name fragments that are never selected automatically while another camera is available. Demoted
+   * cameras stay in camera lists, so users can select them. Cameras that match the excluded patterns are removed from
+   * the lists even when they also match a demoted pattern.
+   *
+   * @param patterns - `true` (default) uses the default patterns, `false` demotes no camera, a list sets custom
+   *   patterns.
+   */
+  setDemotedCameraNamePatterns(patterns: boolean | readonly string[] = true) {
+    const resolved = patterns === true ? defaultDemotedCameraPatterns : patterns === false ? [] : patterns;
+
+    store.setState({ demotedCameraNamePatterns: [...resolved] });
+  }
+
   /** Returns cameras that match the shared name and facing filters. */
   filterCameraDevices(
     cameras: Camera[],
     facingFilter = store.getState().facingFilter,
     excludedCameraNamePatterns = store.getState().excludedCameraNamePatterns,
   ): Camera[] {
-    const patterns = excludedCameraNamePatterns
-      .filter((pattern) => pattern.length > 0)
-      .map((pattern) => pattern.toLowerCase());
-
     return cameras.filter(
       (camera) =>
-        !patterns.some((pattern) => camera.name.toLowerCase().includes(pattern)) &&
+        !matchesCameraNamePattern(camera, excludedCameraNamePatterns) &&
         (!facingFilter || facingFilter.includes(camera.facingMode)),
     );
   }
@@ -780,7 +798,11 @@ export class CameraManager {
         }
 
         // Otherwise, use use the `findIdealCamera` function to select the camera
-        selectedCamera ??= await findIdealCamera(cameras, this.resolution, preferredFacing);
+        selectedCamera ??= await findIdealCamera(
+          getAutoSelectionCandidates(cameras, store.getState().demotedCameraNamePatterns),
+          this.resolution,
+          preferredFacing,
+        );
 
         if (!selectedCamera) {
           throw new Error(`No cameras found matching the filter ${preferredFacing}`);

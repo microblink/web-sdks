@@ -134,6 +134,23 @@ export function filterCamerasByFacing(cameras: Camera[], requestedFacing: Facing
   });
 }
 
+/** Returns `true` when the camera name contains any of the case-insensitive patterns. Empty patterns are ignored. */
+export function matchesCameraNamePattern(camera: Camera, patterns: readonly string[]): boolean {
+  const name = camera.name.toLowerCase();
+
+  return patterns.some((pattern) => pattern.length > 0 && name.includes(pattern.toLowerCase()));
+}
+
+/**
+ * Returns the cameras that automatic selection can choose from. These are the cameras that are not demoted, or all
+ * cameras when every camera is demoted.
+ */
+export function getAutoSelectionCandidates(cameras: Camera[], demotedPatterns: readonly string[]): Camera[] {
+  const preferred = cameras.filter((camera) => !matchesCameraNamePattern(camera, demotedPatterns));
+
+  return preferred.length > 0 ? preferred : cameras;
+}
+
 /**
  * Finds the ideal camera based on the provided constraints.
  *

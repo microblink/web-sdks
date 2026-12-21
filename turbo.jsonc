@@ -1,6 +1,6 @@
 {
   "$schema": "https://v2-8-9.turborepo.dev/schema.json",
-  "globalDependencies": ["packages/tsconfig/**"],
+  "globalDependencies": ["packages/shared/tsconfig/**"],
   "tasks": {
     "build": {
       "dependsOn": ["^build"],

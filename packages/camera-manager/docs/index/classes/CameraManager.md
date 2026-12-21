@@ -389,6 +389,29 @@ If true, the video and captured frames will be mirrored horizontally.
 
 ***
 
+### setDemotedCameraNamePatterns()
+
+> **setDemotedCameraNamePatterns**(`patterns?`): `void`
+
+Sets the camera name fragments that are never selected automatically while another camera is available. Demoted
+cameras stay in camera lists, so users can select them. Cameras that match the excluded patterns are removed from
+the lists even when they also match a demoted pattern.
+
+#### Parameters
+
+##### patterns?
+
+`boolean` \| readonly `string`[]
+
+`true` (default) uses the default patterns, `false` demotes no camera, a list sets custom
+  patterns.
+
+#### Returns
+
+`void`
+
+***
+
 ### setExcludedCameraNamePatterns()
 
 > **setExcludedCameraNamePatterns**(`patterns`): `void`

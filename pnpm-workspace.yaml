@@ -1,6 +1,11 @@
 packages:
-  - apps/examples/*
-  - packages/*
+  - apps/examples/*/*
+  - packages/camera-manager
+  - packages/biometrics/*
+  - packages/blinkid/*
+  - packages/blinkid-verify/*
+  - packages/blinkcard/*
+  - packages/shared/*
 
 catalogs:
   oxc:
@@ -36,7 +41,7 @@ catalogs:
   utils:
     common-tags: ^1.8.2
     dotenv-cli: ^8.0.0
-    rimraf: ^6.1.3
+    rimraf: ^6.1.4
     zx: ^8.8.5
   vite:
     vite: "~8.2.4"
@@ -75,9 +80,12 @@ catalog:
 overrides:
   "@babel/runtime@7": 7.29.7
   "@manypkg/get-packages@1>read-yaml-file": 2.1.0
+  "@typescript-eslint/typescript-estree@8>minimatch": 11.0.10
   "ajv@6": 6.15.0
   "brace-expansion@1": 1.1.21
   "brace-expansion@5": 5.0.12
+  "cross-spawn@7": 7.1.1
+  "dompurify@3": 3.5.1
   fast-uri: 3.1.9
   flatted: 3.4.4
   "immutable@5": 5.1.9
