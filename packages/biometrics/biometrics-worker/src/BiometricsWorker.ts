@@ -25,7 +25,7 @@ import { obtainNewServerPermission } from "@microblink/worker-common/licencing";
 import { mbToWasmPages } from "@microblink/worker-common/mbToWasmPages";
 import { sanitizeProxyUrls } from "@microblink/worker-common/proxy-url-validator";
 import { detectWasmFeatures } from "@microblink/worker-common/wasm-feature-detect";
-import { getSdkInitPlatformDetails, isThreadedWasmVariant } from "@microblink/worker-common/wasmVariant";
+import { isThreadedWasmVariant } from "@microblink/worker-common/wasmVariant";
 import { installWorkerCrashReporter } from "@microblink/worker-common/workerCrashReporter";
 
 import { BiometricsWorkerLifecycleError } from "./BiometricsWorkerLifecycleError";
@@ -383,12 +383,12 @@ export class BiometricsWorker {
         { module },
         {
           schemaName: "ping.sdk.init.start",
-          schemaVersion: "3.0.0",
+          schemaVersion: "4.0.0",
           sessionNumber: 0,
           data: {
             packageName: self.location.hostname,
             platform: "Emscripten",
-            platformDetails: getSdkInitPlatformDetails(false, wasmVariant),
+            platformDetails: wasmVariant,
             product: "Biometrics",
             userId,
             pingProxyEnabled:

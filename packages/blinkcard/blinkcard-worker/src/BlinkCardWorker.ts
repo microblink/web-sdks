@@ -28,7 +28,7 @@ import {
   type SanitizedProxyUrls,
 } from "@microblink/worker-common/proxy-url-validator";
 import { detectWasmFeatures } from "@microblink/worker-common/wasm-feature-detect";
-import { getSdkInitPlatformDetails, isThreadedWasmVariant } from "@microblink/worker-common/wasmVariant";
+import { isThreadedWasmVariant } from "@microblink/worker-common/wasmVariant";
 import { installWorkerCrashReporter } from "@microblink/worker-common/workerCrashReporter";
 import { expose, finalizer, proxy, ProxyMarked, transfer } from "comlink";
 
@@ -336,12 +336,12 @@ export class BlinkCardWorker {
     // Queue init pinglet before remote license check; flush only if init fails.
     this.reportPinglet({
       schemaName: "ping.sdk.init.start",
-      schemaVersion: "3.0.0",
+      schemaVersion: "4.0.0",
       sessionNumber: 0,
       data: {
         packageName: self.location.hostname,
         platform: "Emscripten",
-        platformDetails: getSdkInitPlatformDetails(false, wasmVariant),
+        platformDetails: wasmVariant,
         product: "BlinkCard",
         userId: this.#userId,
         ...getMicroblinkProxyPingFlags(settings.microblinkProxyUrl, licenseUnlockResult),

@@ -65,7 +65,7 @@ describe("BlinkCardWorker", () => {
     const worker = new BlinkCardWorker();
     const pinglet: Ping = {
       schemaName: "ping.sdk.init.start",
-      schemaVersion: "3.0.0",
+      schemaVersion: "4.0.0",
       sessionNumber: 0,
       data: {
         product: "BlinkCard",
