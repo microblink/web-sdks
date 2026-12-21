@@ -1,25 +1,40 @@
 # @microblink/blinkid-verify-core
 
+## 4001.0.1
+
+### Patch Changes
+
+- Fixed `@microblink/blinkid-verify-core` importing the unpublished internal packages `@microblink/analytics` and `@microblink/core-common` at runtime. They are now bundled into `@microblink/blinkid-verify-core`, so installing it no longer leaves unresolved imports.
+- Updated dependencies
+  - @microblink/blinkid-verify-wasm@4001.0.1
+  - @microblink/blinkid-verify-worker@4001.0.1
+
 ## 4001.0.0
 
 ### Major Changes
 
 - Added `setCameraSource(videoElement, track)` to the scanning session returned by `createScanningSession`. Integrations that use `@microblink/blinkid-verify-core` directly must pass the live camera's video element and track before processing frames, and again whenever the camera changes. `process` rejects until `setCameraSource` has been called. Pass `undefined` for both arguments when no live camera is attached. `BlinkIdVerifyUxManager` already does this.
-- ```diff
+
+  ```diff
    const session = await blinkIdVerifyCore.createScanningSession(settings);
   +session.setCameraSource(videoElement, stream.getVideoTracks()[0]);
   ```
+
 - Removed `inputImageSource` from `BlinkIdVerifySessionSettings` because scanning sessions always read live video. Remove `inputImageSource` from the settings passed to `createScanningSession`:
-- ```diff
+
+  ```diff
    await blinkIdVerifyCore.createScanningSession({
   -  inputImageSource: "video",
    });
   ```
-- Removed the `InputImageSource` type export. Remove any imports of it.
+
+  Removed the `InputImageSource` type export. Remove any imports of it.
+
 - Changed `BlinkIdVerifyCore` from the raw worker proxy to an object that exposes `initBlinkIdVerify`, `createScanningSession`, `reportPinglet`, `sendPinglets`, and `terminate`. The worker's `progressStatusCallback` property is no longer available on it. Pass the progress callback as the second argument to `loadBlinkIdVerifyCore` instead. `RemoteScanningSession` is now a class with the same documented methods plus `setCameraSource`.
 - Updated the generated Verify payload to schema `2.0.0`. Self-hosted Verify 4000.3.0 through 4000.6.0 rejects these payloads and must be upgraded to a release that accepts payload schema `2.0.0`. There is no SDK option to keep generating the older payload.
 - Updated `process` on the scanning session to transfer each frame to the worker instead of copying it. `image.data` is detached after the call, so integrations that read the frame after `process` must use the returned `arrayBuffer`, which holds the frame pixels:
-- ```diff
+
+  ```diff
    const result = await session.process(image);
   -const pixels = image.data;
   +const pixels = new Uint8ClampedArray(result.arrayBuffer);
@@ -28,7 +43,8 @@
 ### Minor Changes
 
 - Added `scanningSettings.passportDataPageScanOnly` and `scanningSettings.secondSideWithNoExtractableDataSkipped` to `BlinkIdVerifySessionSettings`. These restore control over passport and second-side capture that was dropped in `4000.0.0`, and use the same names as the equivalent BlinkID settings. Both default to `true`.
-- ```ts
+
+  ```ts
   await blinkIdVerifyCore.createScanningSession({
     scanningSettings: {
       // Require the second passport page on passport types that support one.
@@ -41,6 +57,8 @@
 
 ### Patch Changes
 
+- Fixed `loadBlinkIdVerifyCore` leaking a running worker and its Wasm memory when initialization fails. Calling `terminate()` on a core instance now always stops its worker, even when the worker is unresponsive, and pending calls, including scanning session calls such as `process()` and `getResult()`, reject instead of hanging when the worker crashes.
+- Fixed applications failing to build with `@microblink/blinkid-verify-core` because its bundle imported the unpublished `@microblink/analytics` and `@microblink/core-common` packages. These internal packages are now bundled, and the bundle imports only packages listed in its published dependencies.
 - Updated the on-device document recognizer.
 - Updated scanning sessions to process a few more frames before reporting `document-scanned`. Integrations that call `process` directly must keep sending frames until it is reported.
 - Updated dependencies

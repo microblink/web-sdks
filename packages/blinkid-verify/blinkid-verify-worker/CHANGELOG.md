@@ -1,9 +1,17 @@
 # @microblink/blinkid-verify-worker
 
+## 4001.0.1
+
+### Patch Changes
+
+- Updated dependencies
+  - @microblink/blinkid-verify-wasm@4001.0.1
+
 ## 4001.0.0
 
 ### Patch Changes
 
+- Updated the `ping.sdk.init.start` analytics event to schema version `4.0.0`. Its `platformDetails` now always reports the Wasm variant and no longer marks the build as `lightweight`.
 - Updated dependencies
   - @microblink/blinkid-verify-wasm@4001.0.0
 

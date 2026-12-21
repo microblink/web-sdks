@@ -8,7 +8,14 @@ import { fs, path } from "zx";
 import { dependencies } from "./package.json";
 
 const bundledDependency = "@microblink/blinkid-verify-wasm/browser";
-const externalDependencies = new Set(Object.keys(dependencies));
+// Workspace packages are internal: they are not published, and
+// scripts/prepare-publish.mts drops them from the published manifest, so they
+// must be bundled. Only the remaining dependencies stay external.
+const externalDependencies = new Set(
+  Object.entries(dependencies)
+    .filter(([, version]) => !version.startsWith("workspace:"))
+    .map(([name]) => name),
+);
 
 function isExternalDependency(id: string): boolean {
   if (id === bundledDependency || id.startsWith(".") || id.startsWith("/") || id.startsWith("\0")) {
