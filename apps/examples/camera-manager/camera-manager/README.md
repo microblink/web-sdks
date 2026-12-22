@@ -30,4 +30,4 @@ The application provides a "Scan" button that, when clicked, performs the follow
 
 ## How to Run
 
-For detailed instructions on how to install dependencies and run this example, please refer to the [main README file](./../README.md).
+For detailed instructions on how to install dependencies and run this example, please refer to the [main README file](../../README.md).

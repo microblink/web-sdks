@@ -68,9 +68,9 @@ The SDK opens the front camera, guides the user, and calls `onResult` with a [`F
 
 ## Examples
 
-- [Biometrics Simple](../../../apps/examples/biometrics-simple/): guided capture with `createBiometricsUi`.
-- [Biometrics Advanced Setup](../../../apps/examples/biometrics-advanced-setup/): guided capture composed from the headless SDK, `@microblink/biometrics-ux-manager`, and Camera Manager.
-- [Biometrics Custom UI](../../../apps/examples/biometrics-custom-ui/): headless capture with `createBiometrics`, Camera Manager, and an application-owned interface.
+- [Biometrics Simple](../../../apps/examples/biometrics/biometrics-simple/): guided capture with `createBiometricsUi`.
+- [Biometrics Advanced Setup](../../../apps/examples/biometrics/biometrics-advanced-setup/): guided capture composed from the headless SDK, `@microblink/biometrics-ux-manager`, and Camera Manager.
+- [Biometrics Custom UI](../../../apps/examples/biometrics/biometrics-custom-ui/): headless capture with `createBiometrics`, Camera Manager, and an application-owned interface.
 
 ## Browser Support
 

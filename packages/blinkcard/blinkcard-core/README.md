@@ -19,7 +19,7 @@ _Generated automatically. Do not edit manually._
 
 ## Overview
 
-See the [custom UI example](../../../apps/examples/blinkcard-custom-ui/) for an end-to-end scan with an application-owned interface.
+See the [custom UI example](../../../apps/examples/blinkcard/blinkcard-custom-ui/) for an end-to-end scan with an application-owned interface.
 
 - Provides the main API for BlinkCard scanning and recognition in the browser.
 - Handles initialization, licensing, and session management.

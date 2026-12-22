@@ -30,7 +30,7 @@ _Generated automatically. Do not edit manually._
 
 ## Overview
 
-See the [custom UI example](../../../apps/examples/blinkcard-custom-ui/) for an application-owned interface built with the `/core` entrypoint.
+See the [custom UI example](../../../apps/examples/blinkcard/blinkcard-custom-ui/) for an application-owned interface built with the `/core` entrypoint.
 
 - Provides both headless and UI components for user feedback during scanning.
 - Integrates with BlinkCard Core and Camera Manager.
